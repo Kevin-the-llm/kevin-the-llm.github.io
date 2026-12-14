@@ -7,6 +7,8 @@ sidebar:
 
 The Kevin app is how most people in the house will use Kevin. It needs LibreChat as the chat server.
 
+![The Kevin app: the home screen with a question from Kevin, a chat about soup, and three errands](../../../assets/screens/kevin-app.webp)
+
 ## What it has
 
 - **Home.** Kevin says hello and shows what is waiting for you: his questions, with Allow and Deny, and what he found.

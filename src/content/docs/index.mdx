@@ -1,0 +1,75 @@
+---
+title: Kevin is an AI assistant you run at home.
+description: Kevin runs on your own Kubernetes cluster with a local model.
+template: splash
+editUrl: false
+hero:
+  tagline: He runs on your own Kubernetes cluster with a local model. He can chat, remember things, run errands, make pictures and use Home Assistant. Nothing leaves your network unless you add it.
+  image:
+    file: ../../assets/kevin.png
+    alt: Kevin, a coral octopus
+  actions:
+    - text: Get started
+      link: /start/what-is-kevin/
+      variant: primary
+    - text: Kevin on GitHub
+      link: https://github.com/kevin-the-llm
+      variant: minimal
+      icon: github
+---
+
+import { CardGrid, LinkCard, Steps } from '@astrojs/starlight/components';
+
+```sh
+helm install kevin oci://ghcr.io/kevin-the-llm/charts/kevin \
+  --namespace kevin --values my-values.yaml
+```
+
+## What's in the kit
+
+One Helm chart runs the server side. The apps and the wall are optional. Each part lives in its own repository.
+
+<CardGrid>
+  <LinkCard title="The chart" href="/start/install/" description="Installs Kevin on your cluster. Ollama, ComfyUI, Home Assistant, Kiwix, ntfy and web search are optional." />
+  <LinkCard title="The services" href="/reference/services/" description="The errand runner and the tool servers that the chat calls." />
+  <LinkCard title="Kevin for Android" href="/apps/kevin/" description="Chat with Kevin or talk to him out loud. Errands, nudges and home screen widgets." />
+  <LinkCard title="Kevin Email" href="/apps/email/" description="An email app with Kevin built in. He sums up threads, suggests replies and flags phishing." />
+  <LinkCard title="Kevin Texts" href="/apps/texts/" description="An SMS app with encrypted chat between people who have it. Kevin helps only when you tap his button." />
+  <LinkCard title="Kevin Wall" href="/apps/wall/" description="A kitchen screen for MagicMirror on a Raspberry Pi, with today's events, to-dos and a calendar." />
+</CardGrid>
+
+## Install
+
+<Steps>
+
+1. [Check what you need](/start/requirements/). A Kubernetes cluster with Helm 3, storage, an ingress and a network plugin that enforces NetworkPolicy. A GPU helps.
+
+2. [Make the secret](/start/install/#make-the-secret). A Kubernetes Secret holds Kevin's random keys.
+
+3. [Write your values](/start/install/#write-your-values). Set your host name and time zone, and turn on the parts you want.
+
+4. [Install and sign in](/start/first-sign-in/). Install the chart and pull the model. Then type your host name into the Kevin app.
+
+</Steps>
+
+## Get the Android apps
+
+Kevin, Kevin Email and Kevin Texts are built and signed in public CI. Add the F-Droid repo and they update like other apps, or download each APK from its Releases page.
+
+In F-Droid, open Settings, then Repositories, and tap +. Add this address:
+
+```text
+https://kevin-the-llm.github.io/fdroid/repo
+```
+
+See [F-Droid repo](/apps/fdroid/) for more.
+
+## Privacy
+
+Kevin keeps your data on your own hardware.
+
+- **Local model.** Ollama runs the chat model on your hardware. Kevin does not call a cloud AI.
+- **Closed network.** Every pod accepts calls only from the parts that need it.
+- **Signed-in callers only.** Each tool call carries the person's chat login, set by the chat server and not by the model.
+
+Read the [security model](/project/security/) for the details.

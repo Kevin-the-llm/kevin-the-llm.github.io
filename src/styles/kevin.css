@@ -1,0 +1,66 @@
+/* Kevin's look, taken from the Kevin app's theme (kevin-app lib/look.dart):
+   cream and coral in light mode, warm brown in dark mode, Nunito for words. */
+:root {
+  --sl-font: 'Nunito Variable', system-ui, sans-serif;
+  --sl-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --sl-color-accent-low: #46322b;
+  --sl-color-accent: #f0603f;
+  --sl-color-accent-high: #ffc9b3;
+  --sl-color-white: #f6e3d6;
+  --sl-color-gray-1: #ead6c9;
+  --sl-color-gray-2: #c9ac9e;
+  --sl-color-gray-3: #a08476;
+  --sl-color-gray-4: #6e5449;
+  --sl-color-gray-5: #46322b;
+  --sl-color-gray-6: #2f211c;
+  --sl-color-black: #1f1512;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #fff1e6;
+  --sl-color-accent: #b5401f;
+  --sl-color-accent-high: #8a3b22;
+  --sl-color-white: #3b2219;
+  --sl-color-gray-1: #4d3026;
+  --sl-color-gray-2: #5e3f33;
+  --sl-color-gray-3: #7a5a4c;
+  --sl-color-gray-4: #a08476;
+  --sl-color-gray-5: #ead9c6;
+  --sl-color-gray-6: #fbeee0;
+  --sl-color-gray-7: #fff6ec;
+  --sl-color-black: #fff6ec;
+  --sl-color-bg-nav: #fff6ec;
+  --sl-color-bg-sidebar: #fff6ec;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 900;
+}
+
+.sl-link-button.primary {
+  background: #f0603f;
+  border-color: #f0603f;
+  color: #fff;
+  box-shadow: 0 3px 0 #b5401f;
+}
+
+.sl-link-button {
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.card,
+.sl-link-card {
+  border-radius: 1.5rem;
+}
+
+.hero img {
+  max-width: 18rem;
+}
+
+.site-title img {
+  border-radius: 0.6rem;
+}

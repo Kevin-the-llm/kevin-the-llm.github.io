@@ -1,0 +1,44 @@
+---
+title: Kevin Texts
+description: Set up the secure chat relay and the Kevin Texts app.
+sidebar:
+  order: 3
+---
+
+Kevin Texts is an Android texting app. It becomes the phone's main SMS and MMS app, adds end-to-end encrypted chat between people who have it, and asks Kevin for help only when you tap a Kevin button.
+
+## Turn it on
+
+Kevin Texts needs LibreChat as the chat server.
+
+```yaml
+texts:
+  enabled: true
+  relayHost: secure.example.com
+  linksHost: links.example.com
+```
+
+`relayHost` is the secure chat relay. `linksHost` finds the place behind a short Google Maps link so a text can show a place card, without the phone asking Google.
+
+Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-texts/releases), then sign in with your Kevin login. Secure chat is one switch after that.
+
+## Secure chat
+
+Messages are encrypted on the phones with MLS (RFC 9420) and a post-quantum ciphersuite. The relay passes sealed messages between phones and can't read them.
+
+The relay can still see which accounts are in a chat and when a message was sent. It can't see the words or the chat's name.
+
+To check that nobody is in the middle, compare safety numbers. The chat menu shows 60 digits and a QR code for each person. The same number on both phones means the chat is safe. If someone's key changes, the chat warns you until you compare again.
+
+A **private chat** is a secure chat where Kevin is off for good. It opens only after your fingerprint or PIN, and screenshots of it come out black.
+
+## Kevin and your texts
+
+- A text goes to Kevin only when you tap a Kevin button: Replies, Help me write, Sum up or Ask Kevin.
+- Kevin never sends a text. His words go in the text box, and you tap Send.
+- Texts are written by other people, so the app marks them as data and sends them only to the `texts-helper` prompt, which has no tools.
+- Spam protection is off until you turn it on. When it's on, Kevin checks the first texts from an unknown number, once. Texts from contacts, group texts and secure chats never go to him.
+
+## Group text search
+
+To let Kevin search one SMS group text from the chat, see [Group text search](/configure/add-ons/#group-text-search).

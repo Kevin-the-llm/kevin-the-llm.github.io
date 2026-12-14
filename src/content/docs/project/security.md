@@ -21,7 +21,7 @@ Mail, texts and web pages hold text that other people wrote, and that text might
 
 ## The network
 
-The chart's NetworkPolicy rules let each pod accept calls only from the parts that need it, and keep the database, memories and Kiwix from reaching anything. See [Network rules](/configure/network-rules/).
+The chart's NetworkPolicy rules let each pod accept calls only from the parts that need it. With `networkPolicies.egress` on, they also keep the database, memories and Kiwix from reaching anything. See [Network rules](/configure/network-rules/).
 
 ## Builds
 

@@ -12,10 +12,11 @@ The wall needs no Kevin server and no passwords. Anyone in the kitchen can read 
 ## Install
 
 1. Install MagicMirror² on the Pi.
-2. Copy the module:
+2. Get the module and copy it into MagicMirror:
 
    ```sh
-   cp -r MMM-KevinWall ~/MagicMirror/modules/
+   git clone https://github.com/kevin-the-llm/kevin-wall
+   cp -r kevin-wall/MMM-KevinWall ~/MagicMirror/modules/
    ```
 
 3. In `~/MagicMirror/config/config.js`, keep the stock `calendar` module as the event source and add this one:

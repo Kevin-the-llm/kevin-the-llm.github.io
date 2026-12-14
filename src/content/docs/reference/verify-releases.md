@@ -25,7 +25,7 @@ For example, `IMAGE` is `errand-runner` and `REPO` is `kevin-server`.
 Each APK on a Releases page has a `.sha256` file beside it:
 
 ```sh
-sha256sum -c kevin-app-<version>.apk.sha256
+sha256sum -c <apk file>.sha256
 ```
 
 The [F-Droid repo](/apps/fdroid/) checks the checksum and the build provenance of every APK before it offers it.

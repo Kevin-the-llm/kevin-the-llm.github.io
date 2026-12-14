@@ -26,6 +26,6 @@ MongoDB runs without a login and depends on the chart's network rules to keep ot
 
 ## Host names
 
-Pick a host name for the chat, like `kevin.example.com`, and one for the errand runner, like `errands.example.com`. Kevin Email and Kevin Texts each want their own hosts too if you turn them on. You need TLS certificates for each one. Let's Encrypt works.
+Pick a host name for the chat, like `kevin.example.com`, and one for the errand runner, like `errands.example.com`. Kevin Texts wants its own hosts too if you turn it on. You need TLS certificates for each one. Let's Encrypt works.
 
 Next: [install the chart](/start/install/).

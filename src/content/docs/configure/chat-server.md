@@ -9,7 +9,7 @@ Set `chat.type` to `librechat` (the default) or `openwebui`.
 
 | | LibreChat | Open WebUI |
 | --- | --- | --- |
-| Kevin, Kevin Email and Kevin Texts apps | Yes | No, the apps need LibreChat |
+| Kevin and Kevin Texts apps | Yes | No, the apps need LibreChat |
 | Kevin's tools on the web page | On in every chat | Turned on per chat with the tools button |
 | Editing a picture you sent | Yes | No, but making new pictures works |
 | New accounts | Made by hand | People sign up on the page |
@@ -30,14 +30,13 @@ With Open WebUI, a small Job builds an Ollama model named `kevin` with Kevin's p
 
 ## Your own prompt
 
-`chat.prompt` replaces Kevin's prompt, and `chat.mailPrompt` gives Kevin Email its own. Both go in your values file.
+`chat.prompt` replaces Kevin's prompt. It goes in your values file.
 
 To keep a prompt out of your values and out of git, put it in a Secret instead. This works with LibreChat:
 
 ```sh
 kubectl -n kevin create secret generic kevin-prompts \
-  --from-file=assistant=my-prompt.txt \
-  --from-file=mail-helper=my-mail-prompt.txt
+  --from-file=assistant=my-prompt.txt
 ```
 
 ```yaml
@@ -46,4 +45,4 @@ chat:
   promptVersion: "1"
 ```
 
-`mail-helper` is optional. LibreChat reads the Secret only when it starts, so change `promptVersion` each time you change a prompt.
+LibreChat reads the Secret only when it starts, so change `promptVersion` each time you change the prompt.

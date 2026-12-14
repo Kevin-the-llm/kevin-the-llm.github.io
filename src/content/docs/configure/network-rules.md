@@ -11,18 +11,8 @@ The chart closes Kevin's pods to each other with NetworkPolicy (`networkPolicies
 
 Each part accepts calls only from the parts that need it. A pod in the release with no rule of its own accepts nothing (`networkPolicies.defaultDeny`).
 
-Kevin Email's metrics port (9100) stays closed unless you say who may scrape it:
-
-```yaml
-networkPolicies:
-  metricsFrom:
-    - namespaceSelector:
-        matchLabels:
-          kubernetes.io/metadata.name: monitoring
-```
-
 ## Outbound
 
-With `networkPolicies.egress` on, the database, memories, group text and Kiwix can't reach anything. Mail, link previews and web search can reach the internet, but no address in your home network or your cluster.
+With `networkPolicies.egress` on, the database, memories, group text and Kiwix can't reach anything. Link previews and web search can reach the internet, but no address in your home network or your cluster.
 
-The outbound rules name address ranges, and clusters differ in how they apply them. If mail, link previews or web search stop working, or your mail server is on your home network, set `networkPolicies.egress: false`.
+The outbound rules name address ranges, and clusters differ in how they apply them. If link previews or web search stop working, set `networkPolicies.egress: false`.

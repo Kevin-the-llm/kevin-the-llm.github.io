@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-The Kevin F-Droid repo has Kevin, Kevin Email and Kevin Texts. Once it's added, F-Droid installs and updates them like any other app.
+The Kevin F-Droid repo has Kevin and Kevin Texts. Once it's added, F-Droid installs and updates them like any other app.
 
 ## Add it
 

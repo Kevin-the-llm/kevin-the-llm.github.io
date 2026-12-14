@@ -7,7 +7,7 @@ sidebar:
 
 ## What stays on your hardware
 
-The chat model runs in Ollama on your cluster. Chats, memories, errands and mail are stored in your cluster's volumes. Kevin doesn't call a cloud AI. Things leave your network only when you turn on a part that needs the internet, like web search, link previews or mail sync.
+The chat model runs in Ollama on your cluster. Chats, memories and errands are stored in your cluster's volumes. Kevin doesn't call a cloud AI. Things leave your network only when you turn on a part that needs the internet, like web search or link previews.
 
 ## Who is asking
 
@@ -17,7 +17,7 @@ A person is known by the whole email address of their chat account. Make account
 
 ## Text from strangers
 
-Mail, texts and web pages hold text that other people wrote, and that text might try to give Kevin orders. Kevin Email and Kevin Texts send it only to prompts that have no tools, and mark it as data.
+Texts and web pages hold words that other people wrote, and those words might try to give Kevin orders. Kevin Texts sends them only to a prompt that has no tools, and marks them as data.
 
 ## The network
 

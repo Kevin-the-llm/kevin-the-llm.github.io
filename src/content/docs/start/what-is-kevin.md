@@ -24,10 +24,9 @@ He can:
 | [kevin-deploy](https://github.com/kevin-the-llm/kevin-deploy) | The Helm chart. Start here. |
 | [kevin-server](https://github.com/kevin-the-llm/kevin-server) | The errand runner and the tool servers, as container images. |
 | [kevin-app](https://github.com/kevin-the-llm/kevin-app) | The Android app. |
-| [kevin-email](https://github.com/kevin-the-llm/kevin-email) | The email app and its mail service. |
 | [kevin-texts](https://github.com/kevin-the-llm/kevin-texts) | The texting app, its secure chat relay and link previews. |
 | [kevin-wall](https://github.com/kevin-the-llm/kevin-wall) | A kitchen screen for a Raspberry Pi. |
-| [fdroid](https://github.com/kevin-the-llm/fdroid) | The F-Droid repository for the three Android apps. |
+| [fdroid](https://github.com/kevin-the-llm/fdroid) | The F-Droid repository for the Android apps. |
 
 Everything is under the Apache-2.0 license.
 

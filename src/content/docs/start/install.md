@@ -33,7 +33,6 @@ Some optional parts need more keys in the same Secret. Each part's page says whi
 | `HA_TOKEN` | Home Assistant, a long-lived access token |
 | `SEARXNG_SECRET` | Web search, a random string |
 | `PUSH_TOPICS_JSON` | ntfy, see [Push messages](/configure/add-ons/#push-messages) |
-| `KEVINMAIL_STORE_KEY` | Kevin Email, see [Kevin Email](/apps/email/) |
 
 ## Write your values
 
@@ -63,7 +62,6 @@ These parts are optional. Turn each one on in your values:
 | Kiwix | `kiwix.enabled` | Offline Wikipedia answers |
 | ntfy | `ntfy.enabled` | Nudges and finished errands pushed to phones |
 | Web search | `webSearch.enabled` | A private SearXNG for web answers |
-| Kevin Email | `mail.enabled` | The mail service for the email app |
 | Kevin Texts | `texts.enabled` | The secure chat relay and link previews |
 
 Every setting is listed in [Chart values](/reference/chart-values/).

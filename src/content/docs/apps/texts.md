@@ -7,6 +7,8 @@ sidebar:
 
 Kevin Texts is an Android texting app. It becomes the phone's main SMS and MMS app, adds end-to-end encrypted chat between people who have it, and asks Kevin for help only when you tap a Kevin button.
 
+![Kevin Texts: a list of chats, and a chat with the Replies, Help me write and Sum up buttons](../../../assets/screens/kevin-texts.webp)
+
 ## Turn it on
 
 Kevin Texts needs LibreChat as the chat server.

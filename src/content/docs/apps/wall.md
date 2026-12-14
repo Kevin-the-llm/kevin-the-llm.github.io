@@ -7,6 +7,8 @@ sidebar:
 
 Kevin Wall is a [MagicMirror²](https://magicmirror.builders/) module for a 1920 x 1080 screen, made for a Raspberry Pi. The left third shows today: Kevin on his hill with a speech bubble, the date, the weather, today's events and what comes next. The right side has a to-do card for each person and a three-week calendar.
 
+![Kevin Wall: Kevin on his hill with today's weather and events, to-do cards for three people, and a three-week calendar](../../../assets/screens/kevin-wall.webp)
+
 The wall needs no Kevin server and no passwords. Anyone in the kitchen can read it, so don't give it anything private.
 
 ## Install

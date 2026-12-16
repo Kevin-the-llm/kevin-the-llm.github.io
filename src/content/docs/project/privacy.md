@@ -17,7 +17,11 @@ Each app sends data only to the server address you type when you set it up. That
 
 - **Kevin** sends your chats, the photos you share, and your voice while you talk to Kevin, so the server can answer. The camera and microphone are used only while you use those features.
 - **Kevin Email** gets and sends your mail through your server's mail service, and keeps a copy of recent mail on the phone so it opens quickly.
-- **Kevin Texts** is your phone's texting app, so it reads, sends and stores your SMS and MMS messages and reads your contacts to show names. These stay on the phone. A text goes to your server only when you tap a Kevin button, or when you use secure chat. Secure chats are end-to-end encrypted: the server passes them on but can't read them.
+- **Kevin Texts** is your phone's texting app, so it reads, sends and stores your SMS and MMS messages and reads your contacts to show names. These stay on the phone. A text goes to your server only in these cases:
+  - when you tap a Kevin button;
+  - when you use secure chat, which is end-to-end encrypted: the server passes it on but can't read it;
+  - when spam protection (off until you turn it on) checks the first texts from an unknown number, once;
+  - when a text has a short Google Maps link: the link goes to your server, which finds the place so the text can show a place card.
 
 Your login is kept in the phone's secure storage. Your password is sent to your server once, to sign in, and is never stored.
 

@@ -12,6 +12,14 @@ npm run dev      # http://localhost:4321
 npm run build    # writes dist/
 ```
 
-The Pages workflow builds every pull request and publishes `main`.
+The Pages workflow builds every pull request and publishes `main`. Every
+published file has signed SLSA build provenance. To check a page:
+
+```sh
+curl -sO https://kevin-the-llm.github.io/index.html
+gh attestation verify index.html --repo kevin-the-llm/kevin-the-llm.github.io \
+  --signer-workflow kevin-the-llm/.github/.github/workflows/attest-files.yml
+```
+
 `/fdroid/` belongs to the [F-Droid repo](https://github.com/kevin-the-llm/fdroid),
 so no page here may use that path.

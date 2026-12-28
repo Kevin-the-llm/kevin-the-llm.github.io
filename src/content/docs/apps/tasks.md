@@ -51,4 +51,6 @@ tasks:
 
 Each person can then connect their own account in the app's settings. A task becomes a To Do, and a repeating task becomes a Daily. Changes go both ways, and finishing one in either place gives you its reward. Each repeating task that you miss costs health in Habitica.
 
-You pick which lists are in Habitica. Habits, rewards and challenges stay there. When both sides changed the same thing, the change in Kevin wins.
+You pick which lists are in Habitica. When both sides changed the same thing, the change in Kevin wins.
+
+With an account connected, a **Habits** tab shows your Habits from Habitica. Tap plus or minus to score one, or add, change and delete them there. Each tap needs a connection to your server. Rewards and challenges stay in Habitica.

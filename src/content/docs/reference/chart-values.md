@@ -24,7 +24,7 @@ Every setting, with a comment on what it does, is in [charts/kevin/values.yaml](
 | `kiwix.enabled`, `kiwix.zimFile` | Offline Wikipedia |
 | `ntfy.enabled`, `ntfy.baseUrl` | Push messages |
 | `webSearch.enabled` | Private web search |
-| `tasks.enabled`, `tasks.host`, `tasks.users` | Kevin Tasks |
+| `tasks.enabled`, `tasks.host`, `tasks.users`, `tasks.habiticaClient` | Kevin Tasks |
 | `texts.enabled`, `texts.relayHost`, `texts.linksHost` | Kevin Texts |
 | `networkPolicies.enabled`, `networkPolicies.egress` | Network rules |
 | `kevinServer.version` | Run another kevin-server release with this chart |

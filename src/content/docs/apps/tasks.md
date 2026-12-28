@@ -39,3 +39,16 @@ The phone rings at the time of a task. A task without a time, and a deadline, ri
 In the Android app, open Settings and tap "Import from Google Tasks". Google doesn't hand over the time, the repeat or the star of a task, so the app then shows the tasks that may miss one. Nothing changes at Google, and what came in before isn't added twice.
 
 Google only answers an app that it knows. The [README](https://github.com/kevin-the-llm/kevin-tasks#import-from-google) says how to register yours.
+
+## Connect Habitica
+
+This is off until you set `tasks.habiticaClient` to `<your Habitica user ID>-KevinTasks`. Habitica asks every program for the user ID of the person who runs it.
+
+```yaml
+tasks:
+  habiticaClient: 11111111-2222-3333-4444-555555555555-KevinTasks
+```
+
+Each person can then connect their own account in the app's settings. A task becomes a To Do, and a repeating task becomes a Daily. Changes go both ways, and finishing one in either place gives you its reward. Each repeating task that you miss costs health in Habitica.
+
+You pick which lists are in Habitica. Habits, rewards and challenges stay there. When both sides changed the same thing, the change in Kevin wins.

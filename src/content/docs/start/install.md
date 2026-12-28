@@ -32,6 +32,7 @@ Some optional parts need more keys in the same Secret. Each part's page says whi
 | `WEBUI_SECRET_KEY` | Open WebUI, a random string |
 | `HA_TOKEN` | Home Assistant, a long-lived access token |
 | `SEARXNG_SECRET` | Web search, a random string |
+| `KEVINTASKS_STORE_KEY` | Kevin Tasks, see [Turn it on](/apps/tasks/#turn-it-on) |
 | `PUSH_TOPICS_JSON` | ntfy, see [Push messages](/configure/add-ons/#push-messages) |
 
 ## Write your values
@@ -62,6 +63,7 @@ These parts are optional. Turn each one on in your values:
 | Kiwix | `kiwix.enabled` | Offline Wikipedia answers |
 | ntfy | `ntfy.enabled` | Nudges and finished errands pushed to phones |
 | Web search | `webSearch.enabled` | A private SearXNG for web answers |
+| Kevin Tasks | `tasks.enabled` | The to-do app's server and website |
 | Kevin Texts | `texts.enabled` | The secure chat relay and link previews |
 
 Every setting is listed in [Chart values](/reference/chart-values/).

@@ -18,7 +18,8 @@ published file has signed SLSA build provenance. To check a page:
 ```sh
 curl -sO https://kevin-the-llm.github.io/index.html
 gh attestation verify index.html --repo kevin-the-llm/kevin-the-llm.github.io \
-  --signer-workflow kevin-the-llm/.github/.github/workflows/attest-files.yml
+  --signer-workflow kevin-the-llm/.github/.github/workflows/attest-files.yml \
+  --source-ref refs/heads/main --deny-self-hosted-runners
 ```
 
 `/fdroid/` belongs to the [F-Droid repo](https://github.com/kevin-the-llm/fdroid),

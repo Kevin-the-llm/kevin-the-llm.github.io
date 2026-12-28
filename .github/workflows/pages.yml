@@ -1,5 +1,7 @@
 # Builds the docs on every pull request, and publishes them to GitHub Pages
-# when main changes.
+# when main changes. Before it publishes, every file of the site gets signed
+# SLSA build provenance, so a visitor can check any page they download. A run
+# started by hand from another branch only builds.
 name: Pages
 
 on:
@@ -36,13 +38,33 @@ jobs:
         run: npm run build
 
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main'
         with:
           path: dist
 
-  deploy:
-    if: github.event_name != 'pull_request'
+      # The Pages artifact is one archive, which visitors never see. The attest
+      # job signs the loose files instead, the same bytes Pages serves.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: github.ref == 'refs/heads/main'
+        with:
+          name: site-files
+          path: dist
+          if-no-files-found: error
+
+  attest:
+    if: github.ref == 'refs/heads/main'
     needs: build
+    permissions:
+      id-token: write
+      attestations: write
+    uses: kevin-the-llm/.github/.github/workflows/attest-files.yml@afb5337afc3303a759ec6aa64353bb5e571bf954 # main
+    with:
+      artifact-name: site-files
+      subject-path: "**/*"
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: [build, attest]
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

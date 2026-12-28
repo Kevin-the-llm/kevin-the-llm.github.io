@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-This policy covers the Android apps Kevin, Kevin Email and Kevin Texts, from Google Play, F-Droid or GitHub Releases.
+This policy covers the Android apps Kevin, Kevin Email, Kevin Tasks and Kevin Texts, from Google Play, F-Droid or GitHub Releases.
 
 ## The short version
 
@@ -17,6 +17,7 @@ Each app sends data only to the server address you type when you set it up. That
 
 - **Kevin** sends your chats, the photos you share, and your voice while you talk to Kevin, so the server can answer. The camera and microphone are used only while you use those features.
 - **Kevin Email** gets and sends your mail through your server's mail service, and keeps a copy of recent mail on the phone so it opens quickly.
+- **Kevin Tasks** sends your lists and tasks to your server, which stores them encrypted, and keeps a copy on the phone so it works offline. Only when you import from Google Tasks does it ask Google for permission to read your tasks. Your server then reads them once, and nothing is sent to Google about your tasks in Kevin.
 - **Kevin Texts** is your phone's texting app, so it reads, sends and stores your SMS and MMS messages and reads your contacts to show names. These stay on the phone. A text goes to your server only in these cases:
   - when you tap a Kevin button;
   - when you use secure chat, which is end-to-end encrypted: the server passes it on but can't read it;

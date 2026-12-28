@@ -1,0 +1,41 @@
+---
+title: Kevin Tasks
+description: Set up the to-do server, the Android app and the website.
+sidebar:
+  order: 4
+---
+
+Kevin Tasks is a to-do app for Android and the browser. It has lists, subtasks, repeating tasks, deadlines and reminders. It also works without a connection, and passes your changes on later.
+
+![Kevin Tasks: a list with a repeating task and a trip with subtasks, and the page of one task](../../../assets/screens/kevin-tasks.webp)
+
+## Turn it on
+
+Kevin Tasks needs LibreChat as the chat server.
+
+```yaml
+tasks:
+  enabled: true
+  host: tasks.example.com
+  users: [jane.doe@example.com, sam.doe@example.com]
+```
+
+`host` is both the website and the address that the app uses. Only the people in `users` can sign in, each to their own tasks.
+
+The server encrypts the tasks it stores. Make its key, put it in the [Secret](/start/install/#make-the-secret) as `KEVINTASKS_STORE_KEY`, and keep a copy offline:
+
+```sh
+docker run --rm ghcr.io/kevin-the-llm/kevin-tasks:0.7.0 python -m kevintasks.store.crypto
+```
+
+Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-tasks/releases), then sign in with your Kevin login.
+
+## Reminders
+
+The phone rings at the time of a task. A task without a time, and a deadline, ring in the morning at the time you pick in the settings. Reminders also come when the phone is offline. The website reminds you while it is open.
+
+## Bring in your Google Tasks
+
+In the Android app, open Settings and tap "Import from Google Tasks". Google doesn't hand over the time, the repeat or the star of a task, so the app then shows the tasks that may miss one. Nothing changes at Google, and what came in before isn't added twice.
+
+Google only answers an app that it knows. The [README](https://github.com/kevin-the-llm/kevin-tasks#import-from-google) says how to register yours.

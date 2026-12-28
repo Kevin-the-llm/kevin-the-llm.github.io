@@ -62,6 +62,7 @@ These parts are optional. Turn each one on in your values:
 | Kiwix | `kiwix.enabled` | Offline Wikipedia answers |
 | ntfy | `ntfy.enabled` | Nudges and finished errands pushed to phones |
 | Web search | `webSearch.enabled` | A private SearXNG for web answers |
+| Kevin Tasks | `tasks.enabled` | The to-do app's server and website |
 | Kevin Texts | `texts.enabled` | The secure chat relay and link previews |
 
 Every setting is listed in [Chart values](/reference/chart-values/).

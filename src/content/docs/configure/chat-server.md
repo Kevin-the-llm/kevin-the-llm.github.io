@@ -9,22 +9,22 @@ Set `chat.type` to `librechat` (the default) or `openwebui`.
 
 | | LibreChat | Open WebUI |
 | --- | --- | --- |
-| Kevin and Kevin Texts apps | Yes | No, the apps need LibreChat |
+| The Kevin apps | Yes | No, the apps need LibreChat |
 | Kevin's tools on the web page | On in every chat | Turned on per chat with the tools button |
 | Editing a picture you sent | Yes | No, but making new pictures works |
-| New accounts | Made by hand | People sign up on the page |
+| New accounts | Made by hand | People sign up, and the admin approves them |
 
 Pick LibreChat if you want the apps.
 
 ## Open WebUI
 
-Open WebUI hands control of the server to the first person who signs up. Sign up yourself before anyone else can reach the page:
+Open WebUI makes the first person who signs up the admin. Sign up yourself before anyone else can reach the page:
 
 1. Install with `ingress.enabled: false`.
 2. Sign up through `kubectl port-forward`.
 3. Turn the ingress on.
 
-After that, only say yes to sign-ups from people you know, and check the email address they typed. Kevin knows people by that address.
+After that, each new account waits until you approve it in the admin panel. Only say yes to people you know, and check the email address they typed. Kevin knows people by that address.
 
 With Open WebUI, a small Job builds an Ollama model named `kevin` with Kevin's prompt on top of `chat.model`. It keeps retrying until that model is pulled.
 

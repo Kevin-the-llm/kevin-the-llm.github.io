@@ -23,7 +23,7 @@ With LibreChat, nobody can sign up on the page. Make each person's account by ha
 kubectl -n kevin exec -it deploy/kevin-librechat -c librechat -- npm run create-user
 ```
 
-A person is known by the whole email address of their chat account. Use the same addresses you listed in your values.
+A person is known by the whole email address of their chat account. Use the same addresses you listed in your values, such as in `owners`.
 
 If you chose Open WebUI, see [Chat server](/configure/chat-server/) first.
 

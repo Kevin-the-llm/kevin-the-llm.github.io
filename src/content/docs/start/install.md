@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-The kevin-deploy chart installs the chat server, memories and the errand runner on your cluster, plus any optional parts you turn on.
+The kevin-deploy chart installs the chat server, memories, the errand runner and the inbox on your cluster, plus any optional parts you turn on.
 
 :::caution[Before you start]
 Check that your network plugin enforces NetworkPolicy. MongoDB runs without a login and relies on it. See [Network rules](/configure/network-rules/).
@@ -25,7 +25,7 @@ kubectl -n kevin create secret generic kevin-secrets \
   --from-literal=JWT_REFRESH_SECRET="$(openssl rand -hex 32)"
 ```
 
-Some optional parts need more keys in the same Secret. Each part's page says which.
+Some optional parts need more keys in the same Secret.
 
 | Key | Needed for |
 | --- | --- |
@@ -33,14 +33,19 @@ Some optional parts need more keys in the same Secret. Each part's page says whi
 | `HA_TOKEN` | Home Assistant, a long-lived access token |
 | `SEARXNG_SECRET` | Web search, a random string |
 | `KEVINTASKS_STORE_KEY` | Kevin Tasks, see [Turn it on](/apps/tasks/#turn-it-on) |
+| `KEVINCAL_STORE_KEY` | Kevin Calendar, its encryption key |
+| `KEVINMAIL_STORE_KEY` | Kevin Email, its encryption key |
 | `PUSH_TOPICS_JSON` | ntfy, see [Push messages](/configure/add-ons/#push-messages) |
+| `NUDGE_AGENT_ID`, `NUDGE_API_KEY` | Optional, see [Friendlier nudges](/configure/add-ons/#friendlier-nudges) |
+
+The [kevin-deploy README](https://github.com/kevin-the-llm/kevin-deploy#install) says how to make the calendar and email keys.
 
 ## Write your values
 
 Save this as `my-values.yaml` and change it to fit your house:
 
 ```yaml
-# The chat accounts of the people in your house.
+# The people who run the house, by the email of their chat account.
 owners: [jane.doe@example.com, sam.doe@example.com]
 timeZone: America/Chicago
 ingress:
@@ -50,6 +55,8 @@ ingress:
   errandsHost: errands.example.com
   tlsSecret: kevin-tls
 ```
+
+`owners` get errands, nudges, videos and the Home Assistant to-do tools, and can change the memories that everyone shares. Everyone else with an account gets the chat, their own memories and reminders.
 
 People type only `host` into the Kevin apps. The apps then read `https://<host>/.well-known/kevin`, which the chart serves, to find the other servers.
 
@@ -63,10 +70,14 @@ These parts are optional. Turn each one on in your values:
 | Kiwix | `kiwix.enabled` | Offline Wikipedia answers |
 | ntfy | `ntfy.enabled` | Nudges and finished errands pushed to phones |
 | Web search | `webSearch.enabled` | A private SearXNG for web answers |
+| Kevin Calendar | `calendar.enabled` | The calendar's server and website |
+| Kevin Email | `mail.enabled` | The mail service and website |
 | Kevin Tasks | `tasks.enabled` | The to-do app's server and website |
 | Kevin Texts | `texts.enabled` | The secure chat relay and link previews |
 
-Every setting is listed in [Chart values](/reference/chart-values/).
+The inbox (`inbox.enabled`) is on by default. It is how Kevin remembers things on his own, and it reads nothing until a person turns on "Kevin's memory" in an app.
+
+[Chart values](/reference/chart-values/) lists the settings you'll change most often.
 
 ## Install
 

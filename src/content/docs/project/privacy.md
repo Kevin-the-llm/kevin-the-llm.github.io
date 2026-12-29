@@ -9,13 +9,13 @@ This policy covers the Android apps Kevin, Kevin Calendar, Kevin Email, Kevin Ta
 
 ## The short version
 
-The Kevin project collects nothing. The apps have no analytics, no ads and no crash reporting. They talk to the Kevin server that you, or your household, run and type the address of. Kevin Calendar, Kevin Email and Kevin Tasks also talk to Google, but only after you tap "Import from Google" or "Log into Google" and allow it. Kevin Tasks talks to Habitica if you connect it. Nobody at the Kevin project can see your data.
+The Kevin project collects nothing on its own. The apps have no analytics, no ads and no crash reporting. They talk to the Kevin server that you, or your household, run and type the address of. Kevin Calendar, Kevin Email and Kevin Tasks also talk to Google, but only after you tap "Import from Google" or "Log into Google" and allow it. Kevin Tasks talks to Habitica if you connect it. Nobody at the Kevin project can see your data.
 
 ## Where your data goes
 
 Each app sends your data to the server address you type when you set it up. What goes to Google is under [Google data](#google-data). The server is yours: its owner decides what is kept and for how long. See the [security model](/project/security/) for what the server keeps.
 
-- **Kevin** sends your chats, the photos you share, and your voice while you talk to Kevin, so the server can answer. The camera and microphone are used only while you use those features.
+- **Kevin** sends your chats, the photos you share, and your voice while you talk to Kevin, so the server can answer. The camera and microphone are used only while you use those features, with one exception. If you turn on "Hey Kevin", the phone listens for his name, always or only while it charges, as you choose. That sound is checked on the phone and not saved, and none is sent until the phone hears the name.
 - **Kevin Calendar** sends your calendars and events to your server, which stores their words encrypted, and keeps an encrypted copy on the phone so it works offline. When you subscribe to a calendar from a link, your server fetches it from that address.
 - **Kevin Email** gets and sends your mail through your server's mail service, and keeps an encrypted copy of recent mail on the phone so it opens quickly. If you allow it, the phone reads its own contacts to suggest people to write to. Those stay on the phone.
 - **Kevin Tasks** sends your lists and tasks to your server, which stores them encrypted, and keeps a copy on the phone so it works offline. When you connect Habitica, your server keeps your Habitica login encrypted, and sends Habitica the tasks of the lists you pick: their titles, details, subtasks, dates, repeats and difficulty, and when you finish them. It also sends the Habits that you add, change, score or delete in Kevin Tasks, and keeps no copy of them.
@@ -23,7 +23,10 @@ Each app sends your data to the server address you type when you set it up. What
   - when you tap a Kevin button;
   - when you use secure chat, which is end-to-end encrypted: the server passes it on but can't read it;
   - when spam protection (off until you turn it on) checks the first texts from an unknown number, once;
+  - when Kevin's memory (off until you turn it on) is on for a chat you picked: the new texts of that chat go to your server, also while the app is closed, so Kevin can remember things and set reminders. Secure and private chats never do;
   - when a text has a short Google Maps link: the link goes to your server, which finds the place so the text can show a place card.
+
+If you turn on Kevin's memory in the Kevin app, he also reads what you write to him in chats, to remember what matters and set reminders. Kevin Calendar and Kevin Email have the same switch, for coming events and new mail.
 
 Your login is kept in the phone's secure storage. Your password is sent to your server once, to sign in, and is never stored.
 
@@ -73,17 +76,24 @@ The Kevin apps' use and transfer of information received from Google APIs follow
 
 Data from Google Workspace APIs, which include Gmail, Calendar, Tasks and contacts, is not used to develop, improve or train generalized or non-personalized AI or machine learning models.
 
+## Reports and debug logs
+
+Nothing here is sent unless you send it.
+
+- **Reports of Kevin's answers.** The flag beside something Kevin wrote opens a new GitHub issue in your browser. In Kevin and Kevin Email, his words are already filled in. In Kevin Texts they are not. You can change the issue before you send it. GitHub issues are public.
+- **Debug logs.** Kevin Calendar and Kevin Email can send a debug log to your own server, where Kevin looks for what went wrong. Kevin Texts makes one that you send with an app you pick. You see the log first, and it has no messages, mail or event words in it.
+
 ## Demo mode
 
 Each app has a demo mode with made-up sample data. It needs no server and sends nothing anywhere.
 
 ## Sharing
 
-The Kevin project doesn't sell or share data, because it never receives any. Services that you turn on in your own server, such as web search, follow their own policies.
+The Kevin project doesn't sell or share data, because it never receives any, except what you write in a public GitHub issue. Services that you turn on in your own server, such as web search, follow their own policies.
 
 ## Deleting your data
 
-Uninstalling an app removes everything it kept on the phone. Signing out removes your login. You can delete your mail accounts, events and tasks in the apps, and whoever runs your server can delete everything on it. Backups of the server are kept for as long as its owner chooses.
+Uninstalling an app removes everything it kept on the phone. Signing out removes your login, and signs out the other Kevin apps on the phone that share it. You can delete your mail accounts, events and tasks in the apps, and whoever runs your server can delete everything on it. Backups of the server are kept for as long as its owner chooses.
 
 ## Children
 

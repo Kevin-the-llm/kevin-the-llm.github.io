@@ -49,7 +49,7 @@ Kevin also helps with this data inside the apps. He can sum up and sort mail, su
 
 ### How it is kept and protected
 
-- **Calendar and Tasks.** Google gives the phone a permission that can only read and ends after about an hour. The phone passes it to your server for that one import, and the server doesn't keep it. The server stores the imported events and tasks until you delete them. Their words are encrypted. Dates, times and repeat rules are not, because the server has to search by them.
+- **Calendar and Tasks.** Google gives the phone a code that works once. Your server swaps it at Google for a permission that can only read and ends after about an hour. The phone and the server use it for that one import, and neither keeps it. The server stores the imported events and tasks until you delete them. Their words are encrypted. Dates, times and repeat rules are not, because the server has to search by them.
 - **Gmail.** Your server keeps a lasting key from Google, and a copy of your mail, both encrypted, for as long as the account is in Kevin Email.
 - **Contacts.** Your server keeps names and email addresses in memory only and never writes them to disk.
 

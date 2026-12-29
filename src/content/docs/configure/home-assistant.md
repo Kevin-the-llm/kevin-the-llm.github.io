@@ -2,7 +2,7 @@
 title: Home Assistant
 description: Connect Kevin to Home Assistant for to-dos, a calendar, house commands and voice.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 With Home Assistant connected, Kevin can:

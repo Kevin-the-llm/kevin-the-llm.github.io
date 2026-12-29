@@ -24,6 +24,8 @@ The Kevin app is how most people in the house will use Kevin. It needs LibreChat
 
 Errands, nudges, muted words and quiet hours are for the people in the chart's `owners` list. Everyone else can chat, talk and have reminders.
 
+See [What to say to Kevin](/apps/what-to-say/) for examples.
+
 ## Install
 
 Add the [F-Droid repo](/apps/fdroid/), or download the APK from [Releases](https://github.com/kevin-the-llm/kevin-app/releases) and check it against its `.sha256` file. Obtainium can follow the Releases page too.
@@ -43,7 +45,7 @@ The app reads `https://<your address>/.well-known/kevin` to find the errand runn
 
 A public certificate, such as one from Let's Encrypt, works with nothing more to do.
 
-Your own certificate authority works too, for an address like `https://kevin.home`. Add the CA on the phone first (Settings, Security, Encryption & credentials, Install a certificate, CA certificate). At setup the app finds it, shows its name and asks once. From then on it trusts that CA for Kevin's servers.
+Your own certificate authority works too. See [Addresses and certificates](/configure/addresses/#your-own-certificate-authority).
 
 ## "Hey Kevin"
 

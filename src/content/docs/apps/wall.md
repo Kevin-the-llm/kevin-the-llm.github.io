@@ -2,7 +2,7 @@
 title: Kevin Wall
 description: A kitchen screen for MagicMirror on a Raspberry Pi.
 sidebar:
-  order: 7
+  order: 8
 ---
 
 Kevin Wall is a [MagicMirror²](https://magicmirror.builders/) module for a 1920 x 1080 screen, made for a Raspberry Pi. The left third shows today: Kevin on his hill with a speech bubble, the date, the weather, today's events and what comes next. The right side has a to-do card for each person and a three-week calendar.
@@ -43,7 +43,39 @@ The wall needs no Kevin server and no passwords. Anyone in the kitchen can read 
 
 ## Weather and to-dos
 
-`dataUrl` points to a JSON file with the weather and the to-do cards. Leave it empty for a calendar-only wall. Something on your side writes the file, like a cron job that reads your weather service and to-do lists. The [kevin-wall README](https://github.com/kevin-the-llm/kevin-wall#weather-and-to-dos) shows the format.
+`dataUrl` points to a JSON file with the weather and the to-do cards. Leave it empty for a calendar-only wall. Something on your side writes the file, like a cron job that reads your weather service and to-do lists.
+
+```json
+{
+  "weather": {
+    "today": { "high": 71, "low": 54 },
+    "hours": [
+      { "label": "9 AM", "temp": 60, "icon": "partly-cloudy" },
+      { "label": "12 PM", "temp": 68, "icon": "sunny" }
+    ]
+  },
+  "todos": [
+    {
+      "owner": "sam",
+      "name": "Sam",
+      "total": 5,
+      "items": [{ "text": "Return library books", "due": "Fri" }, "Call the dentist"]
+    }
+  ]
+}
+```
+
+| Key | What it does |
+| --- | --- |
+| `today` | The high and low beside the date |
+| `hours` | Up to 5 times of day. The `icon` of the first one sets the sky behind Kevin |
+| `icon` | `sunny`, `clear-night`, `partly-cloudy`, `partly-cloudy-night`, `cloudy`, `showers`, `rain`, `thunderstorm`, `snow`, `sleet`, `hail`, `fog` or `windy` |
+| `owner` | Picks the card's colour from `colors` |
+| `name` | The title of the card |
+| `items` | The to-dos, each as plain text or with a `due` label. The card shows the first 4 |
+| `total` | How many to-dos there are in all, for the "+3 more" note |
+
+The wall reads the file again every 10 minutes. If it can't, the last copy stays on the screen with a small "offline" note.
 
 ## Everyday events
 

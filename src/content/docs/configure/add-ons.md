@@ -2,7 +2,7 @@
 title: Add-ons
 description: Offline Wikipedia, push messages, web search, friendlier nudges and group text search.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 ## Offline Wikipedia

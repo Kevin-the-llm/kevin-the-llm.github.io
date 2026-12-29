@@ -32,5 +32,7 @@ Every setting, with a comment on what it does, is in [charts/kevin/values.yaml](
 | `mail.enabled`, `mail.host`, `mail.users`, `mail.kevinCanAct` | Kevin Email |
 | `tasks.enabled`, `tasks.host`, `tasks.users`, `tasks.habiticaClient` | Kevin Tasks |
 | `texts.enabled`, `texts.relayHost`, `texts.linksHost` | Kevin Texts |
+| `librechat.loginDays` | How many days a login lasts |
+| `storageClass`, and `storage` under each part | [Where the data goes, and how much room it gets](/configure/storage/) |
 | `networkPolicies.enabled`, `networkPolicies.egress` | Network rules |
 | `kevinServer.version` | Run another kevin-server release with this chart |

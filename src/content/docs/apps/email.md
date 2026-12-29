@@ -2,7 +2,7 @@
 title: Kevin Email
 description: Set up the mail service, the Android app and the website.
 sidebar:
-  order: 6
+  order: 7
 ---
 
 Kevin Email is a mail app for Android and the browser, with Kevin built in. He sums up threads, suggests replies, helps you write, sorts the inbox, and checks for spam and phishing. All of that runs on your own model.

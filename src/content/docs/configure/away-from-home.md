@@ -2,7 +2,7 @@
 title: Away from home
 description: Reach Kevin through a VPN, and what still works without one.
 sidebar:
-  order: 7
+  order: 10
 ---
 
 Kevin is made for your home network. To reach him from elsewhere, connect the phone to your home with a VPN, such as WireGuard. Don't open Kevin to the internet.

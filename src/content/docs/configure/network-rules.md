@@ -2,7 +2,7 @@
 title: Network rules
 description: How the chart keeps Kevin's pods apart, and what to do when a rule gets in the way.
 sidebar:
-  order: 5
+  order: 8
 ---
 
 The chart closes Kevin's pods to each other with NetworkPolicy (`networkPolicies.enabled`, on by default). Your network plugin has to enforce NetworkPolicy for this to do anything.

@@ -2,7 +2,7 @@
 title: Models and pictures
 description: Run the chat model with Ollama and pictures with ComfyUI.
 sidebar:
-  order: 2
+  order: 3
 ---
 
 ## Ollama

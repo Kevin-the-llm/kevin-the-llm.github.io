@@ -2,7 +2,7 @@
 title: Kevin Calendar
 description: Set up the calendar server, the Android app and the website.
 sidebar:
-  order: 5
+  order: 6
 ---
 
 Kevin Calendar is a calendar for the household, on Android and in the browser. It has schedule, day, 3-day, week, month and year views, repeating events, search and reminders. The Android app also works without a connection, and passes your changes on later.

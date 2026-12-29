@@ -22,10 +22,10 @@ tasks:
 
 `host` is both the website and the address that the app uses. Only the people in `users` can sign in, each to their own tasks.
 
-The server encrypts the tasks it stores. Make its key, put it in the [Secret](/start/install/#make-the-secret) as `KEVINTASKS_STORE_KEY`, and keep a copy offline:
+The server encrypts the tasks it stores. Make its key with the image version in the chart's `tasks.version`, put it in the [Secret](/start/install/#make-the-secret) as `KEVINTASKS_STORE_KEY`, and keep a copy offline:
 
 ```sh
-docker run --rm ghcr.io/kevin-the-llm/kevin-tasks:0.7.0 python -m kevintasks.store.crypto
+docker run --rm ghcr.io/kevin-the-llm/kevin-tasks:<version> python -m kevintasks.store.crypto
 ```
 
 Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-tasks/releases), then sign in with your Kevin login.

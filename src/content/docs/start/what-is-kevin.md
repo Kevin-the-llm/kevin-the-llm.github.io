@@ -12,7 +12,7 @@ He can:
 - answer questions and keep a chat history
 - remember facts you ask him to keep
 - run errands, like "tell me when this page changes" or "remind me tomorrow at 5"
-- send short daily nudges
+- send a short summary each morning, and a nudge when something is due soon
 - make pictures, edit a picture you send, and make short videos (with ComfyUI)
 - answer from an offline copy of Wikipedia (with Kiwix)
 - add to Home Assistant to-do lists and calendars, and run quick house commands (with Home Assistant)
@@ -24,6 +24,9 @@ He can:
 | [kevin-deploy](https://github.com/kevin-the-llm/kevin-deploy) | The Helm chart. Start here. |
 | [kevin-server](https://github.com/kevin-the-llm/kevin-server) | The errand runner and the tool servers, as container images. |
 | [kevin-app](https://github.com/kevin-the-llm/kevin-app) | The Android app. |
+| [kevin-tasks](https://github.com/kevin-the-llm/kevin-tasks) | The to-do app, its server and website. |
+| [kevin-calendar](https://github.com/kevin-the-llm/kevin-calendar) | The calendar app, its server and website. |
+| [kevin-email](https://github.com/kevin-the-llm/kevin-email) | The email app, its mail service and website. |
 | [kevin-texts](https://github.com/kevin-the-llm/kevin-texts) | The texting app, its secure chat relay and link previews. |
 | [kevin-wall](https://github.com/kevin-the-llm/kevin-wall) | A kitchen screen for a Raspberry Pi. |
 | [fdroid](https://github.com/kevin-the-llm/fdroid) | The F-Droid repository for the Android apps. |

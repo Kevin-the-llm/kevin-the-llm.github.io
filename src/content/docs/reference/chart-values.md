@@ -9,7 +9,7 @@ Every setting, with a comment on what it does, is in [charts/kevin/values.yaml](
 
 | Value | What it does |
 | --- | --- |
-| `owners` | Email addresses of the chat accounts in your house |
+| `owners` | Email addresses of the people who get errands, nudges, videos and the Home Assistant to-do tools |
 | `timeZone` | Your time zone. Reminders, nudges and quiet hours use it |
 | `ingress.host` | Kevin's address. People type this into the apps |
 | `ingress.errandsHost` | The errand runner's address |
@@ -20,10 +20,15 @@ Every setting, with a comment on what it does, is in [charts/kevin/values.yaml](
 | `ollama.enabled`, `ollama.externalUrl` | Run Ollama in the chart, or use yours |
 | `ollama.gpu.enabled` | Turn off to run Ollama on the CPU |
 | `comfyui.enabled`, `comfyui.externalUrl` | Pictures and video |
+| `comfyui.imageModel` | The picture model and its files |
 | `homeAssistant.enabled`, `homeAssistant.url` | Home Assistant |
 | `kiwix.enabled`, `kiwix.zimFile` | Offline Wikipedia |
 | `ntfy.enabled`, `ntfy.baseUrl` | Push messages |
 | `webSearch.enabled` | Private web search |
+| `inbox.enabled`, `inbox.sharedLogins` | Kevin's memory, and the logins that several people use, for which he saves nothing on his own |
+| `errandRunner.quietFrom`, `errandRunner.quietTo` | The household's quiet hours |
+| `calendar.enabled`, `calendar.host`, `calendar.users` | Kevin Calendar |
+| `mail.enabled`, `mail.host`, `mail.users` | Kevin Email |
 | `tasks.enabled`, `tasks.host`, `tasks.users`, `tasks.habiticaClient` | Kevin Tasks |
 | `texts.enabled`, `texts.relayHost`, `texts.linksHost` | Kevin Texts |
 | `networkPolicies.enabled`, `networkPolicies.egress` | Network rules |

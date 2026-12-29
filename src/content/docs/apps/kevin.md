@@ -15,9 +15,12 @@ The Kevin app is how most people in the house will use Kevin. It needs LibreChat
 - **Chats.** Talk to Kevin by typing. Pictures and clips he makes show in the chat.
 - **Talk.** A spoken conversation, with the camera on if you want Kevin to see something.
 - **Errands.** What Kevin watches for you. Each errand has an Undo button.
-- **Activity.** Everything the errand runner did for you, newest first.
-- **Nudges.** Short reminders a few times a day, with muted words and quiet hours.
+- **Diary.** Everything the errand runner did for you, newest first.
+- **Reminders.** "Remind me at 5" rings at 5, also without a connection.
+- **Morning summary and nudges.** One short message when your quiet hours end, with what the day holds. During the day a nudge comes only for something due soon, at most four messages a day with the summary. You can mute words and set your own quiet hours.
 - **Widgets.** An "Ask Kevin" bar and a square Kevin for the home screen. The widgets show no data and never use the network.
+
+Errands, nudges, muted words and quiet hours are for the people in the chart's `owners` list. Everyone else can chat, talk and have reminders.
 
 ## Install
 
@@ -38,7 +41,15 @@ Your own certificate authority works too, for an address like `https://kevin.hom
 
 ## On a locked phone
 
-The assistant panel can open over the lock screen. While the phone is locked, Kevin only does things that are safe for anyone holding the phone, like the weather and plain chat with no tools. For anything else he asks you to unlock first.
+The assistant panel can open over the lock screen. While the phone is locked, Kevin only does things that are safe for anyone holding the phone:
+
+- the weather
+- a timer or an alarm
+- lights, switches, fans, thermostats, TVs, speakers and vacuums
+- other Home Assistant devices you name in `LOCKED_PHONE_ENTITIES` on the errand runner, through `errandRunner.extraEnv`
+- plain chat with no tools
+
+For anything else, such as door locks, garage doors, errands and memories, he asks you to unlock first.
 
 ## Build it yourself
 

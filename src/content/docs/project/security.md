@@ -7,7 +7,7 @@ sidebar:
 
 ## What stays on your hardware
 
-The chat model runs in Ollama on your cluster. Chats, memories and errands are stored in your cluster's volumes. Kevin doesn't call a cloud AI. Things leave your network only when you turn on a part that needs the internet, like web search or link previews.
+The chat model runs in Ollama on your cluster. Chats, memories and errands are stored in your cluster's volumes. Kevin doesn't call a cloud AI. Things leave your network only when you turn on a part that needs the internet, like web search, link previews or Kevin Email.
 
 ## Who is asking
 
@@ -17,11 +17,13 @@ A person is known by the whole email address of their chat account. Make account
 
 ## Text from strangers
 
-Texts and web pages hold words that other people wrote, and those words might try to give Kevin orders. Kevin Texts sends them only to a prompt that has no tools, and marks them as data.
+Texts and web pages hold words that other people wrote, and those words might try to give Kevin orders. The Kevin apps send texts and mail only to a prompt that has no tools, and mark them as data. What Kevin reads for his memory is also read without tools.
+
+A web page could tell Kevin to put private facts in an address and open it. So he opens only pages that his search found or, with LibreChat, that a person linked. The words of a search still go to the search engines.
 
 ## The network
 
-The chart's NetworkPolicy rules let each pod accept calls only from the parts that need it. With `networkPolicies.egress` on, they also keep the database, memories and Kiwix from reaching anything. See [Network rules](/configure/network-rules/).
+The chart's NetworkPolicy rules let each pod accept calls only from the parts that need it. With `networkPolicies.egress` on, they also keep the database, memories, group text and Kiwix from reaching anything. See [Network rules](/configure/network-rules/).
 
 ## Builds
 

@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-Kevin Texts is an Android texting app. It becomes the phone's main SMS and MMS app, adds end-to-end encrypted chat between people who have it, and asks Kevin for help only when you tap a Kevin button.
+Kevin Texts is an Android texting app. It becomes the phone's main SMS and MMS app, adds end-to-end encrypted chat between people who have it, and asks Kevin for help when you tap a Kevin button.
 
 ![Kevin Texts: a list of chats, and a chat with the Replies, Help me write and Sum up buttons](../../../assets/screens/kevin-texts.webp)
 
@@ -36,10 +36,11 @@ A **private chat** is a secure chat where Kevin is off for good. It opens only a
 
 ## Kevin and your texts
 
-- A text goes to Kevin only when you tap a Kevin button: Replies, Help me write, Sum up or Ask Kevin.
+- A text goes to Kevin only when you tap a Kevin button: Replies, Help me write, Sum up or Ask Kevin. Spam protection and Kevin's memory are the exceptions, and both are off until you turn them on.
 - Kevin never sends a text. His words go in the text box, and you tap Send.
-- Texts are written by other people, so the app marks them as data and sends them only to the `texts-helper` prompt, which has no tools.
-- Spam protection is off until you turn it on. When it's on, Kevin checks the first texts from an unknown number, once. Texts from contacts, group texts and secure chats never go to him.
+- Texts are written by other people, so the app marks them as data. For the buttons and spam protection, it sends them only to the `texts-helper` prompt, which has no tools.
+- With spam protection on, Kevin checks the first texts from an unknown number, once. Texts from contacts, group texts and secure chats are never checked.
+- With Kevin's memory on, he reads the new texts of the chats where you pick "Kevin remembers this chat", also while the app is closed. He makes memories and reminders of them, and what he wants to remember waits for your yes in the Kevin app. Secure and private chats never go to him.
 
 ## Group text search
 

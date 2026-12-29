@@ -13,7 +13,9 @@ With Home Assistant connected, Kevin can:
 - use Home Assistant's own tools in the chat
 - listen and speak in the app's voice mode
 
-Without it, those parts are off and the rest of Kevin works as normal. The house's weather then needs a ZIP code set in the app.
+If you turn on [Kevin Tasks](/apps/tasks/), Kevin's to-dos go to each person's own list there and no longer to Home Assistant.
+
+Without Home Assistant, those parts are off and the rest of Kevin works as normal. The house's weather then needs a ZIP code set in the app.
 
 ## Turn it on
 

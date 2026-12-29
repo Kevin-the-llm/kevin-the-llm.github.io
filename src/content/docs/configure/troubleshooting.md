@@ -2,7 +2,7 @@
 title: Troubleshooting
 description: What to check when pods don't start, a sign-in fails or an app can't find the server.
 sidebar:
-  order: 9
+  order: 12
 ---
 
 ## Find out what is wrong
@@ -49,20 +49,18 @@ The app says "Kevin can't be reached. Are you at home or on the VPN?" or "The ap
 
 "This Kevin server has no service for" an app means that the app is missing from that page. Turn the part on in your values.
 
-If you wrote your own ingresses with `ingress.enabled: false`, also set `ingress.ownIngresses: true`. Without it, the page leaves out the errand runner.
+If you wrote [your own ingresses](/configure/addresses/#your-own-ingresses), also set `ingress.ownIngresses: true`. Without it, the page leaves out the errand runner.
 
 ## The app doesn't trust the certificate
 
-The certificate has to cover every host name, not only the chat's.
-
-If your home has its own certificate authority, install its certificate on the phone first. The [Kevin app](/apps/kevin/#certificates) then asks about it once. In Kevin Email, Calendar, Tasks and Texts, turn on "Trust certificates installed on this phone" on the sign-in screen.
+The certificate has to cover [every host name](/configure/addresses/#certificates) you use. If you made it with your own certificate authority, each phone needs [a few steps](/configure/addresses/#your-own-certificate-authority) first.
 
 ## Sign-in fails
 
 - **Wrong email or password.** People sign in with the whole email address of their chat account. You [make the accounts](/start/first-sign-in/#make-the-accounts) yourself.
 - **"This account can't use" an app.** Add the person's address to that part's `users`, such as `mail.users`, and upgrade.
 - **One person's wrong tries lock out everyone.** Set `ingressNetwork` of that part, such as `tasks.ingressNetwork`, to your cluster's pod network. Otherwise the whole household shares one limit.
-- **Signed out after a while.** A login lasts 90 days. Change it with `librechat.loginDays`.
+- **Signed out after a while.** A login lasts 90 days. See [People and logins](/configure/people/#the-90-day-sign-out).
 
 ## Mail, link previews or web search don't work
 

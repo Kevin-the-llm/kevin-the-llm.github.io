@@ -2,7 +2,7 @@
 title: Back up, restore and uninstall
 description: Copy Kevin's data to a safe place, bring it back, and remove Kevin without losing it by accident.
 sidebar:
-  order: 8
+  order: 11
 ---
 
 :::danger[Uninstalling deletes the data]

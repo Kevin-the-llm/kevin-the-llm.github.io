@@ -2,7 +2,7 @@
 title: Upgrading
 description: Move to a newer chart version.
 sidebar:
-  order: 6
+  order: 9
 ---
 
 Each chart version runs one kevin-server release, listed as `appVersion` in the chart. To try another kevin-server release without a new chart, set `kevinServer.version`.

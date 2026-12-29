@@ -2,7 +2,7 @@
 title: Kevin Texts
 description: Set up the secure chat relay and the Kevin Texts app.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 Kevin Texts is an Android texting app. It becomes the phone's main SMS and MMS app, adds end-to-end encrypted chat between people who have it, and asks Kevin for help when you tap a Kevin button.

@@ -2,7 +2,7 @@
 title: Kevin's memory
 description: What Kevin remembers on his own, how to turn it on, and what he never keeps.
 sidebar:
-  order: 2
+  order: 3
 ---
 
 Kevin can remember things and set reminders on his own, from what comes in through his apps. This is off for everyone. Each person turns it on for themselves, in each app where they want it.

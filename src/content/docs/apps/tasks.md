@@ -2,7 +2,7 @@
 title: Kevin Tasks
 description: Set up the to-do server, the Android app and the website.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 Kevin Tasks is a to-do app for Android and the browser. It has lists, subtasks, repeating tasks, deadlines and reminders. It also works without a connection, and passes your changes on later.
@@ -39,6 +39,19 @@ A few settings depend on your cluster:
 ## Kevin and your tasks
 
 With Kevin Tasks on, "add milk to my to-do list" and the morning summary use it. [Kevin's memory](/apps/memory/) can also find tasks in what comes in. [Kevin Calendar](/apps/calendar/) shows each person's own tasks between their events.
+
+## Bring in Home Assistant to-dos
+
+If Kevin kept your to-dos in Home Assistant before, a script can copy the open ones to one person's list. The person has to open Kevin Tasks once first.
+
+Download it from the kevin-server version that you run, which is the `appVersion` of your chart, and pipe it into the errand runner:
+
+```sh
+curl -O https://raw.githubusercontent.com/kevin-the-llm/kevin-server/v<version>/scripts/import-ha-todos.py
+kubectl -n kevin exec -i deploy/kevin-errand-runner -- python - jane.doe@example.com < import-ha-todos.py
+```
+
+It copies the list in `homeAssistant.todoEntity`, with the notes and dates. Nothing changes in Home Assistant. You can run it again within a week without getting anything twice.
 
 ## Widget and shared text
 

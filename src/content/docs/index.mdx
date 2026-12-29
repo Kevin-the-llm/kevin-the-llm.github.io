@@ -34,6 +34,8 @@ One Helm chart runs the server side. The apps and the wall are optional. Each pa
   <LinkCard title="The services" href="/reference/services/" description="The errand runner and the tool servers that the chat calls." />
   <LinkCard title="Kevin for Android" href="/apps/kevin/" description="Chat with Kevin or talk to him out loud. Errands, nudges and home screen widgets." />
   <LinkCard title="Kevin Tasks" href="/apps/tasks/" description="To-dos with repeats and reminders, on your phone and in the browser." />
+  <LinkCard title="Kevin Calendar" href="https://github.com/kevin-the-llm/kevin-calendar" description="A calendar for the household, on your phone and in the browser, with sharing and reminders." />
+  <LinkCard title="Kevin Email" href="https://github.com/kevin-the-llm/kevin-email" description="Your Gmail or other mail, on your phone and in the browser. Kevin sums up, sorts and suggests replies." />
   <LinkCard title="Kevin Texts" href="/apps/texts/" description="An SMS app with encrypted chat between people who have it. Kevin helps only when you tap his button." />
   <LinkCard title="Kevin Wall" href="/apps/wall/" description="A kitchen screen for MagicMirror on a Raspberry Pi, with today's events, to-dos and a calendar." />
 </CardGrid>
@@ -75,3 +77,13 @@ Kevin keeps your data on your own hardware.
 - **Signed-in callers only.** Each tool call carries the person's chat login, set by the chat server and not by the model.
 
 Read the [security model](/project/security/) for the details.
+
+## If you connect Google
+
+You can use the Kevin apps without a Google account. If you connect one, you choose what to allow:
+
+- **Kevin Calendar** reads your Google calendars, to copy your events into it.
+- **Kevin Tasks** reads your Google Tasks, to copy the lists you pick into it.
+- **Kevin Email** reads, sends and changes your Gmail, because it is a mail app. It can also read your Google contacts, to suggest people when you write.
+
+The data goes to your phone and your own server, never to the Kevin project. The [privacy policy](/project/privacy/) says what is kept and how to end the access. See also the [terms of use](/project/terms/).

@@ -131,6 +131,8 @@ Restoring replaces what is in the volumes now. If you still have Kevin running, 
      --version <chart version> --namespace kevin --values my-values.yaml
    ```
 
+   Use `kubectl apply` for the Secret, not `kubectl replace`. The file still holds ids from the old cluster, and `apply` ignores them when it makes a new Secret.
+
    Wait until `kubectl -n kevin get pvc` shows every volume as `Bound`.
 
 2. Stop Kevin, as in step 2 of the backup.

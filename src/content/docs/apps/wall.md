@@ -2,7 +2,7 @@
 title: Kevin Wall
 description: A kitchen screen for MagicMirror on a Raspberry Pi.
 sidebar:
-  order: 5
+  order: 7
 ---
 
 Kevin Wall is a [MagicMirror²](https://magicmirror.builders/) module for a 1920 x 1080 screen, made for a Raspberry Pi. The left third shows today: Kevin on his hill with a speech bubble, the date, the weather, today's events and what comes next. The right side has a to-do card for each person and a three-week calendar.
@@ -45,4 +45,18 @@ The wall needs no Kevin server and no passwords. Anyone in the kitchen can read 
 
 `dataUrl` points to a JSON file with the weather and the to-do cards. Leave it empty for a calendar-only wall. Something on your side writes the file, like a cron job that reads your weather service and to-do lists. The [kevin-wall README](https://github.com/kevin-the-llm/kevin-wall#weather-and-to-dos) shows the format.
 
-The repo also has scripts to lock down the Pi. See [kevin-wall/pi](https://github.com/kevin-the-llm/kevin-wall/tree/main/pi).
+## Everyday events
+
+An event at the same hours on most weekdays, like school, shows as one thin line under the day. `usual` gives it a short name or a colour:
+
+```js
+usual: [{ match: "^Lincoln Elementary", label: "School", color: "#f59e0b" }]
+```
+
+## A Pi that runs hot
+
+Kevin moves less by himself when the Pi gets warm. To set the most he moves, use `motion`: `"always"` (the default), `"calm"` for a still picture where he blinks and sometimes waves, or `"off"`.
+
+## The Pi
+
+The repo has a script that installs the Pi's own updates by itself, and one that hides the mouse pointer. See [kevin-wall/pi](https://github.com/kevin-the-llm/kevin-wall/tree/main/pi).

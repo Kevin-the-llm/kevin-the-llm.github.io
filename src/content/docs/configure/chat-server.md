@@ -28,9 +28,13 @@ After that, each new account waits until you approve it in the admin panel. Only
 
 With Open WebUI, a small Job builds an Ollama model named `kevin` with Kevin's prompt on top of `chat.model`. It keeps retrying until that model is pulled.
 
+## Fast answers
+
+With LibreChat, Kevin answers an easy question at once and thinks first about a hard one. The model sorts each question. Set `chat.skipThinkingWhenEasy: false` to let him always think.
+
 ## Your own prompt
 
-`chat.prompt` replaces Kevin's prompt. It goes in your values file.
+`chat.prompt` replaces Kevin's prompt. `chat.mailPrompt` sets the one for Kevin Email, and `chat.calendarPrompt` the one for Kevin Calendar. They go in your values file.
 
 To keep a prompt out of your values and out of git, put it in a Secret instead. This works with LibreChat:
 
@@ -38,6 +42,8 @@ To keep a prompt out of your values and out of git, put it in a Secret instead. 
 kubectl -n kevin create secret generic kevin-prompts \
   --from-file=assistant=my-prompt.txt
 ```
+
+The keys `mail-helper` and `calendar-helper` hold the other two prompts, and are optional.
 
 ```yaml
 chat:

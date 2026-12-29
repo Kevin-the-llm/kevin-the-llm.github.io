@@ -36,6 +36,7 @@ Some optional parts need more keys in the same Secret.
 | `KEVINCAL_STORE_KEY` | Kevin Calendar, its encryption key |
 | `KEVINMAIL_STORE_KEY` | Kevin Email, its encryption key |
 | `PUSH_TOPICS_JSON` | ntfy, see [Push messages](/configure/add-ons/#push-messages) |
+| `RELAY_BUILDER_SECRET`, `RELAY_SECURITY_SECRET` | Optional, see [Your own agents](/apps/texts/#your-own-agents) |
 | `NUDGE_AGENT_ID`, `NUDGE_API_KEY` | Optional, see [Friendlier nudges](/configure/add-ons/#friendlier-nudges) |
 
 The [kevin-deploy README](https://github.com/kevin-the-llm/kevin-deploy#install) says how to make the calendar and email keys.
@@ -75,7 +76,7 @@ These parts are optional. Turn each one on in your values:
 | Kevin Tasks | `tasks.enabled` | The to-do app's server and website |
 | Kevin Texts | `texts.enabled` | The secure chat relay and link previews |
 
-The inbox (`inbox.enabled`) is on by default. It is how Kevin remembers things on his own, and it reads nothing until a person turns on "Kevin's memory" in an app.
+The inbox (`inbox.enabled`) is on by default. It is how Kevin remembers things on his own, and it reads nothing until a person turns on [Kevin's memory](/apps/memory/) in an app.
 
 [Chart values](/reference/chart-values/) lists the settings you'll change most often.
 

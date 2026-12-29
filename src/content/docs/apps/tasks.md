@@ -28,7 +28,21 @@ The server encrypts the tasks it stores. Make its key with the image version in 
 docker run --rm ghcr.io/kevin-the-llm/kevin-tasks:<version> python -m kevintasks.store.crypto
 ```
 
-Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-tasks/releases), then sign in with your Kevin login.
+Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-tasks/releases), then sign in with your Kevin login. If another Kevin app on the phone is signed in, Kevin Tasks opens signed in. The sign-in screen also has a demo that needs no server.
+
+A few settings depend on your cluster:
+
+- **Sign-in limits.** Set `tasks.ingressNetwork` to your cluster's pod network if that is not in `10.0.0.0/8`. Otherwise the whole household shares one limit of sign-in tries.
+- **Backup.** Everything is in one file, `/data/kevintasks.db`, on the volume of the tasks service. Add that volume to your backup. Tasks can't be read without the key.
+- **Another ingress controller.** The default `tasks.ingressAnnotations` are for ingress-nginx. Set your own for another one.
+
+## Kevin and your tasks
+
+With Kevin Tasks on, "add milk to my to-do list" and the morning summary use it. [Kevin's memory](/apps/memory/) can also find tasks in what comes in. Kevin Calendar shows each person's own tasks between their events.
+
+## Widget and shared text
+
+On Android, a home screen widget shows one list. You can also share text from another app to Kevin Tasks, to make a task of it.
 
 ## Reminders
 
@@ -49,7 +63,7 @@ tasks:
   habiticaClient: 11111111-2222-3333-4444-555555555555-KevinTasks
 ```
 
-Each person can then connect their own account in the app's settings. A task becomes a To Do, and a repeating task becomes a Daily. Changes go both ways, and finishing one in either place gives you its reward. Each repeating task that you miss costs health in Habitica.
+Each person can then log in with their Habitica username and password in the app's settings. The server sends the password to Habitica once and keeps only the API token it gets, encrypted. Someone who signs in to Habitica with another service can type their user ID and API token instead. A task becomes a To Do, and a repeating task becomes a Daily. Changes go both ways, and finishing one in either place gives you its reward. Each repeating task that you miss costs health in Habitica.
 
 You pick which lists are in Habitica. When both sides changed the same thing, the change in Kevin wins.
 

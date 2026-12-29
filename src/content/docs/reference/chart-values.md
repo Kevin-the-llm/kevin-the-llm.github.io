@@ -16,6 +16,7 @@ Every setting, with a comment on what it does, is in [charts/kevin/values.yaml](
 | `ingress.className`, `ingress.tlsSecret` | Your ingress controller and TLS certificate |
 | `chat.type` | `librechat` (default) or `openwebui` |
 | `chat.model` | The Ollama model Kevin chats with |
+| `chat.skipThinkingWhenEasy` | Let Kevin answer easy questions without thinking first |
 | `chat.prompt`, `chat.promptSecret` | Your own prompt, in values or in a Secret |
 | `ollama.enabled`, `ollama.externalUrl` | Run Ollama in the chart, or use yours |
 | `ollama.gpu.enabled` | Turn off to run Ollama on the CPU |

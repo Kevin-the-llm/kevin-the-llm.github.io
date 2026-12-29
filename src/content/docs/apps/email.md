@@ -40,7 +40,7 @@ If your mail server is on your home network, set `networkPolicies.egress: false`
 
 For summaries and draft replies, the service needs a LibreChat account of its own. [Make one](/start/first-sign-in/#make-the-accounts), and put its login in the Secret as `KEVINMAIL_LIBRECHAT_EMAIL` and `KEVINMAIL_LIBRECHAT_PASSWORD`. Kevin reads mail with no tools, because mail holds text that strangers wrote.
 
-To let people ask Kevin in a chat to write or answer an email, set `mail.kevinCanAct: true`. Everyone in `mail.users` gets it, and nothing is sent until they tap Send. Update the Kevin app to 0.14.0 or newer on every phone first. See [Events and emails](/apps/kevin/#events-and-emails).
+To let people ask Kevin in a chat to write or answer an email, set `mail.kevinCanAct: true`. Everyone in `mail.users` gets it, and nothing is sent until they tap Send. Update the Kevin app to 0.14.0 or newer on every phone first, and run Kevin Email 0.17.1 or newer. See [Events and emails](/apps/kevin/#events-and-emails).
 
 [Kevin's memory](/apps/memory/) can remember what matters in new mail. Each person turns it on in the mail app's settings.
 

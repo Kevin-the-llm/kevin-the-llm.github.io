@@ -61,9 +61,9 @@ From Android 14 on, tap Allow under "Nudges and reminders" on the settings page.
 
 ## Events and emails
 
-With [Kevin Calendar](https://github.com/kevin-the-llm/kevin-calendar), you can say "Add the dentist on Tuesday at 3", "Move the dentist to Thursday" or "Delete the dentist". A card shows what he did, with Undo. He asks first when other people see that calendar, or when several events fit.
+With [Kevin Calendar](/apps/calendar/), you can say "Add the dentist on Tuesday at 3", "Move the dentist to Thursday" or "Delete the dentist". A card shows what he did, with Undo. He asks first when other people see that calendar, or when several events fit.
 
-With [Kevin Email](https://github.com/kevin-the-llm/kevin-email), you can say "Write Sam that I'm late". A card shows the whole email, and you can change it. Nothing is sent until you tap Send.
+With [Kevin Email](/apps/email/), you can say "Write Sam that I'm late". A card shows the whole email, and you can change it. Nothing is sent until you tap Send.
 
 Both are off until whoever runs the server sets `calendar.kevinCanAct` or `mail.kevinCanAct` to `true`. Update the Kevin app on every phone first: to 0.13.0 or newer for events, and 0.14.0 or newer for emails. Emails also need Kevin Email 0.17.1 or newer.
 

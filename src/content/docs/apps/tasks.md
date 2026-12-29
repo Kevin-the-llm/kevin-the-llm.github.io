@@ -52,7 +52,7 @@ The phone rings at the time of a task. A task without a time, and a deadline, ri
 
 In the Android app, open Settings and tap "Import from Google". Google doesn't hand over the time, the repeat or the star of a task, so the app then shows the tasks that may miss one. Nothing changes at Google, and what came in before isn't added twice.
 
-Google only answers an app that it knows. The [README](https://github.com/kevin-the-llm/kevin-tasks#import-from-google) says how to register yours.
+The app shows this only when your server has its own client at Google. The [README](https://github.com/kevin-the-llm/kevin-tasks#import-from-google) says how to make one.
 
 ## Connect Habitica
 

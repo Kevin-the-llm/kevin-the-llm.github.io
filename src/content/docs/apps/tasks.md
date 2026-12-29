@@ -38,7 +38,7 @@ A few settings depend on your cluster:
 
 ## Kevin and your tasks
 
-With Kevin Tasks on, "add milk to my to-do list" and the morning summary use it. [Kevin's memory](/apps/memory/) can also find tasks in what comes in. Kevin Calendar shows each person's own tasks between their events.
+With Kevin Tasks on, "add milk to my to-do list" and the morning summary use it. [Kevin's memory](/apps/memory/) can also find tasks in what comes in. [Kevin Calendar](/apps/calendar/) shows each person's own tasks between their events.
 
 ## Widget and shared text
 

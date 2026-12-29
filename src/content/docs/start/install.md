@@ -33,13 +33,13 @@ Some optional parts need more keys in the same Secret.
 | `HA_TOKEN` | Home Assistant, a long-lived access token |
 | `SEARXNG_SECRET` | Web search, a random string |
 | `KEVINTASKS_STORE_KEY` | Kevin Tasks, see [Turn it on](/apps/tasks/#turn-it-on) |
-| `KEVINCAL_STORE_KEY` | Kevin Calendar, its encryption key |
-| `KEVINMAIL_STORE_KEY` | Kevin Email, its encryption key |
+| `KEVINCAL_STORE_KEY` | Kevin Calendar, see [Turn it on](/apps/calendar/#turn-it-on) |
+| `KEVINCAL_LIBRECHAT_EMAIL`, `KEVINCAL_LIBRECHAT_PASSWORD` | Optional, see [Kevin's help](/apps/calendar/#kevins-help) |
+| `KEVINMAIL_STORE_KEY` | Kevin Email, see [Turn it on](/apps/email/#turn-it-on) |
+| `KEVINMAIL_LIBRECHAT_EMAIL`, `KEVINMAIL_LIBRECHAT_PASSWORD` | Optional, see [Kevin's help](/apps/email/#kevins-help) |
 | `PUSH_TOPICS_JSON` | ntfy, see [Push messages](/configure/add-ons/#push-messages) |
 | `RELAY_BUILDER_SECRET`, `RELAY_SECURITY_SECRET` | Optional, see [Your own agents](/apps/texts/#your-own-agents) |
 | `NUDGE_AGENT_ID`, `NUDGE_API_KEY` | Optional, see [Friendlier nudges](/configure/add-ons/#friendlier-nudges) |
-
-The [kevin-deploy README](https://github.com/kevin-the-llm/kevin-deploy#install) says how to make the calendar and email keys.
 
 ## Write your values
 

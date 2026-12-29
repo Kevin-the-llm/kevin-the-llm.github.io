@@ -28,8 +28,8 @@ Every setting, with a comment on what it does, is in [charts/kevin/values.yaml](
 | `webSearch.enabled` | Private web search |
 | `inbox.enabled`, `inbox.sharedLogins` | Kevin's memory, and the logins that several people use, for which he saves nothing on his own |
 | `errandRunner.quietFrom`, `errandRunner.quietTo` | The household's quiet hours |
-| `calendar.enabled`, `calendar.host`, `calendar.users` | Kevin Calendar |
-| `mail.enabled`, `mail.host`, `mail.users` | Kevin Email |
+| `calendar.enabled`, `calendar.host`, `calendar.users`, `calendar.kevinCanAct` | Kevin Calendar |
+| `mail.enabled`, `mail.host`, `mail.users`, `mail.kevinCanAct` | Kevin Email |
 | `tasks.enabled`, `tasks.host`, `tasks.users`, `tasks.habiticaClient` | Kevin Tasks |
 | `texts.enabled`, `texts.relayHost`, `texts.linksHost` | Kevin Texts |
 | `networkPolicies.enabled`, `networkPolicies.egress` | Network rules |

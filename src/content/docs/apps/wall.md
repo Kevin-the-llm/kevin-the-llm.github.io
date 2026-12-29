@@ -50,7 +50,7 @@ The wall needs no Kevin server and no passwords. Anyone in the kitchen can read 
 An event at the same hours on most weekdays, like school, shows as one thin line under the day. `usual` gives it a short name or a colour:
 
 ```js
-usual: [{ match: "^Lincoln Elementary", label: "School", color: "#f59e0b" }]
+usual: [{ match: "^Example School", label: "School", color: "#f59e0b" }]
 ```
 
 ## A Pi that runs hot

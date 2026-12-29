@@ -7,13 +7,13 @@ sidebar:
 
 This policy covers the Android apps Kevin, Kevin Calendar, Kevin Email, Kevin Tasks and Kevin Texts, from Google Play, F-Droid or GitHub Releases, and the websites of these apps that your own server runs.
 
-## The short version
+## Summary
 
 The Kevin project collects nothing on its own. The apps have no analytics, no ads and no crash reporting. They talk to the Kevin server that you, or your household, run and type the address of. Kevin Calendar, Kevin Email and Kevin Tasks also talk to Google, but only after you tap "Import from Google" or "Log into Google" and allow it. Kevin Tasks talks to Habitica if you connect it. Nobody at the Kevin project can see your data.
 
 ## Where your data goes
 
-Each app sends your data to the server address you type when you set it up. What goes to Google is under [Google data](#google-data). The server is yours: its owner decides what is kept and for how long. See the [security model](/project/security/) for what the server keeps.
+Each app sends your data to the server address you type when you set it up. What goes to Google is under [Google data](#google-data). The person who runs that server decides what is kept and for how long. See the [security model](/project/security/) for what the server keeps.
 
 - **Kevin** sends your chats, the photos you share, and your voice while you talk to Kevin, so the server can answer. The camera and microphone are used only while you use those features, with one exception. If you turn on "Hey Kevin", the phone listens for his name, always or only while it charges, as you choose. That sound is checked on the phone and not saved, and none is sent until the phone hears the name.
 - **Kevin Calendar** sends your calendars and events to your server, which stores their words encrypted, and keeps an encrypted copy on the phone so it works offline. When you subscribe to a calendar from a link, your server fetches it from that address.

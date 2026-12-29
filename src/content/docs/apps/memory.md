@@ -24,24 +24,24 @@ He reads new things only, except for the coming events. Chats from a locked phon
 
 ## What he does with it
 
-- **Facts.** When something looks important, like a vet appointment or an allergy, he asks "Should I remember this?" on the phone. The question also waits on the home screen of the Kevin app. He drops the rest without asking.
-- **Reminders.** He reminds you of what a plan needs.
-- **Tasks.** With [Kevin Tasks](/apps/tasks/), "I have to call the vet" goes to your list at once, and Undo in the Diary takes it back. Something another person wrote, like "please send the form back", waits for your yes. Nothing about paying becomes a task from another person's message.
+When something looks important, like a vet appointment or an allergy, he asks "Should I remember this?" on the phone. The question also waits on the home screen of the Kevin app. He drops the rest without asking. He can also set reminders for what a plan needs.
+
+With [Kevin Tasks](/apps/tasks/), "I have to call the vet" goes to your list at once, and you can undo it in the Diary. Something another person wrote, like "please send the form back", waits for your yes. He never makes a task about paying from another person's message.
 
 ## See and change it
 
 In the Kevin app's settings, "What Kevin remembers" shows what he saved, the reminders he set on his own, and what the server kept away from him. You can add, change and delete memories there. "Not useful" takes back a reminder, and he makes no more like it.
 
-## What keeps it safe
+## Limits
 
 - Kevin reads each item on your own model, with no tools.
 - The server holds back codes, passwords, card and ID numbers, and text that gives orders to an AI.
 - What other people wrote never becomes a memory without your yes.
 - An item's words are deleted once he has read them, after a week at the latest. What the server held back is kept for 30 days.
 
-## For whoever runs the server
+## Server settings
 
-The inbox service does this work. It runs by default (`inbox.enabled`).
+The inbox service does this work, and runs by default (`inbox.enabled`).
 
 - Give every person their own login first. List a login that several people use, like one on a kitchen tablet, in `inbox.sharedLogins`. Kevin then saves nothing on his own for it.
 - If you make your own ingresses, send `/api/items`, `/api/switches`, `/api/held` and everything under `/api/memories` and `/api/not-useful` on the errands host to the inbox, port 9650.

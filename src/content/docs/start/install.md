@@ -8,7 +8,7 @@ sidebar:
 The kevin-deploy chart installs the chat server, memories, the errand runner and the inbox on your cluster, plus any optional parts you turn on.
 
 :::caution[Before you start]
-Check that your network plugin enforces NetworkPolicy. MongoDB runs without a login and relies on it. See [Network rules](/configure/network-rules/).
+Check that your network plugin enforces NetworkPolicy, because MongoDB runs without a login and relies on the chart's [network rules](/configure/network-rules/).
 :::
 
 ## Make the secret
@@ -61,7 +61,7 @@ ingress:
 
 People type only `host` into the Kevin apps. The apps then read `https://<host>/.well-known/kevin`, which the chart serves, to find the other servers.
 
-These parts are optional. Turn each one on in your values:
+Turn on the optional parts you want in your values:
 
 | Part | Value | What you get |
 | --- | --- | --- |

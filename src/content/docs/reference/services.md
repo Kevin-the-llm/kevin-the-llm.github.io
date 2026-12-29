@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-Each service is a small Python program in its own container image, published as `ghcr.io/kevin-the-llm/<service>:<version>`. The chart runs them for you. You only need this page to change or build them.
+Each service is a small Python program in its own container image, published as `ghcr.io/kevin-the-llm/<service>:<version>`. The chart runs them for you, so this page is for people who want to change or build them.
 
 | Service | What it does | Port |
 | --- | --- | --- |
@@ -30,6 +30,6 @@ The app API works differently. The app sends the person's chat login, and the er
 
 ## Add-ons
 
-A feature that only makes sense in your house can live in your own image instead of a fork. Build `FROM ghcr.io/kevin-the-llm/errand-runner:<version>`, copy your Python modules next to `server.py`, and list them in `ERRAND_ADDONS`. `errand-runner/addons.py` lists what a module can add.
+You can add a feature for your own house without a fork. Build `FROM ghcr.io/kevin-the-llm/errand-runner:<version>`, copy your Python modules next to `server.py`, and list them in `ERRAND_ADDONS`. `errand-runner/addons.py` lists what a module can add.
 
 Every setting for every service is in the [kevin-server README](https://github.com/kevin-the-llm/kevin-server#settings).

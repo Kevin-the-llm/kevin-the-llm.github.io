@@ -11,11 +11,7 @@ sidebar:
 
 ## What to back up
 
-Three things bring Kevin back:
-
-- **Your values**, the `my-values.yaml` you installed with.
-- **The Secret.** Kevin Email, Kevin Calendar and Kevin Tasks encrypt what they store with keys from it. Without those keys, nobody can read their data.
-- **The volumes** in this table.
+You need the `my-values.yaml` you installed with, the Secret, and the volumes in the table below. Kevin Email, Kevin Calendar and Kevin Tasks encrypt what they store with keys from the Secret, so their volumes are useless without it.
 
 | Volume | What is on it |
 | --- | --- |
@@ -35,9 +31,9 @@ You only have the volumes of the parts you turned on. The names start with the r
 
 ## Make a backup
 
-Kevin is off while you do this. The databases change all the time, and a copy of a running one can be broken.
+Kevin is off while you do this, because a copy of a running database can be broken.
 
-Make an empty folder for the backup. Save this in it as `open-volume.sh`. It starts a small pod that can read one volume.
+Make an empty folder for the backup, and save this in it as `open-volume.sh`. It starts a small pod that can read one volume.
 
 ```sh
 #!/bin/sh
@@ -116,7 +112,7 @@ Then, in that folder:
    kubectl -n kevin scale deployment -l app.kubernetes.io/instance=kevin --replicas=1
    ```
 
-Keep the folder off the cluster. The chats and memories in it are not encrypted, so store it somewhere only you can open. Keep `kevin-secrets.yaml` in another safe place, such as a password manager: with both, anyone can read everything.
+Keep the folder off the cluster, somewhere only you can open, because the chats and memories in it are not encrypted. Move `kevin-secrets.yaml` to another safe place, such as a password manager. Anyone who has both can read everything.
 
 ## Restore
 
@@ -165,9 +161,7 @@ Try a restore once before you need it, on a test cluster if you have one.
 
 ## Uninstall
 
-Make a backup first, even if you think you're done with Kevin.
-
-As a second safety net, tell the cluster to keep the disks behind the volumes:
+Make a backup first. You can also tell the cluster to keep the disks behind the volumes:
 
 ```sh
 for volume in $(kubectl -n kevin get pvc -o jsonpath='{.items[*].spec.volumeName}'); do
@@ -181,6 +175,6 @@ Now remove Kevin:
 helm uninstall kevin --namespace kevin
 ```
 
-The Secret stays, because the chart didn't make it. Disks that you kept show as `Released` in `kubectl get pv`. A new install doesn't pick them up by itself: it starts empty, and your backup fills it. Delete the kept disks yourself when you're sure.
+The Secret stays, because the chart didn't make it. Disks that you kept show as `Released` in `kubectl get pv`. A new install doesn't use them. It starts empty, and you restore your backup into it. Delete the kept disks yourself when you no longer need them.
 
 To remove the Secret as well, delete the namespace with `kubectl delete namespace kevin`. Kevin Email, Kevin Calendar and Kevin Tasks can't read their backups without it, so check that you have your copy.

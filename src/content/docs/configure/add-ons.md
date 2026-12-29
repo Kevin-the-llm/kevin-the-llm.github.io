@@ -32,7 +32,7 @@ Set `webSearch.enabled: true` and add `SEARXNG_SECRET` to the Secret. The chart 
 
 ## Friendlier nudges
 
-Nudges work with plain wording. For friendlier sentences, the errand runner can ask the chat server to reword them, using a LibreChat agent or an Open WebUI model that has no tools. Put its id and an API key in the Secret as `NUDGE_AGENT_ID` and `NUDGE_API_KEY`. The chart doesn't make the agent for you yet.
+The errand runner can ask the chat server to reword its plain nudges, using a LibreChat agent or an Open WebUI model that has no tools. Make the agent yourself, and put its id and an API key in the Secret as `NUDGE_AGENT_ID` and `NUDGE_API_KEY`.
 
 ## Group text search
 

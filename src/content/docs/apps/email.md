@@ -26,15 +26,15 @@ The server encrypts its copy of the mail. Make its key with the image version in
 docker run --rm ghcr.io/kevin-the-llm/kevin-mail:<version> python -m kevinmail.store.crypto
 ```
 
-Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-email/releases), then sign in with your Kevin login. If another Kevin app on the phone is signed in, Kevin Email opens signed in. The sign-in screen also has a demo that needs no server.
+Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-email/releases), then sign in with your Kevin login. If another Kevin app on the phone is signed in, you don't have to. The sign-in screen also has a demo that needs no server.
 
-Run it for your home network and [VPN](/configure/away-from-home/) only, not open to the internet.
+Don't open it to the internet. Use a [VPN](/configure/away-from-home/) to reach it from elsewhere.
 
 ## Your mailbox
 
 Kevin Email works with IMAP mailboxes. A new account shows its newest 5,000 messages of each folder first. Older mail follows in the background, at about 1 GB a day, so give the volume (`mail.storage`) room for the whole mailbox.
 
-If your mail server is on your home network, set `networkPolicies.egress: false`. The outbound rules close your home network otherwise.
+If your mail server is on your home network, set `networkPolicies.egress: false`, because the outbound rules close that network.
 
 ## Kevin's help
 

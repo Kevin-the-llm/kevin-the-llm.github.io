@@ -9,13 +9,11 @@ Kevin is made for your home network. To reach him from elsewhere, connect the ph
 
 ## Set up the VPN
 
-The chart doesn't include a VPN. Run one on your router or a server at home. Then check three things:
+The chart doesn't include a VPN, so run one on your router or a server at home. It has to lead phones to your ingress controller's address. Let it use your home's DNS server too, so that phones can find `kevin.example.com` and Kevin's other host names.
 
-- **The route.** The VPN has to lead phones to your ingress controller's address.
-- **The names.** A phone on the VPN has to find `kevin.example.com` and Kevin's other host names. Let the VPN use your home's DNS server.
-- **The certificates.** The apps only use `https`, on the VPN too. With Let's Encrypt, use the DNS challenge, because the usual check has to reach your server from the internet.
+The apps use `https` on the VPN as well, so you need [certificates](/configure/addresses/#certificates). With Let's Encrypt, use the DNS challenge, because the usual check has to reach your server from the internet.
 
-Give each phone its own preshared key if your VPN can. It protects traffic that someone records today from the computers of the future.
+If your VPN can, give each phone its own preshared key. Then traffic that someone records today stays private even if quantum computers can break today's encryption later.
 
 To test it, turn off Wi-Fi on the phone, turn on the VPN and open `https://kevin.example.com/.well-known/kevin` in its browser. You should see a short list of addresses.
 
@@ -32,7 +30,7 @@ tasks:
   vpnNets: "10.13.13.0/24"
 ```
 
-That is the default. Separate several networks with commas. The setting only changes what the apps show. It doesn't let anyone in or keep anyone out.
+This is the default. Separate several networks with commas. The setting only changes what the apps show, and has no effect on who can connect.
 
 ## Without the VPN
 

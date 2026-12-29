@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-People type one address into the Kevin apps, like `kevin.example.com`. The apps then fetch `https://kevin.example.com/.well-known/kevin` to find everything else. They never guess a host name.
+People type one address into the Kevin apps, like `kevin.example.com`. The apps then fetch `https://kevin.example.com/.well-known/kevin` to find everything else.
 
 The errand runner answers that path. The chart routes it there on the chat's host and fills in the addresses from your values.
 

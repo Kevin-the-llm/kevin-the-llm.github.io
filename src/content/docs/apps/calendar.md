@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-Kevin Calendar is a calendar for the household, on Android and in the browser. It has schedule, day, 3-day, week, month and year views, repeating events, search and reminders. The Android app also works without a connection, and passes your changes on later.
+Kevin Calendar is a calendar for the household, on Android and in the browser. It has schedule, day, 3-day, week, month and year views, repeating events, search and reminders. Without a connection you can keep using the Android app, and it sends your changes later.
 
 ## Turn it on
 
@@ -26,16 +26,15 @@ The server encrypts the words of the events it stores. Make its key with the ima
 docker run --rm ghcr.io/kevin-the-llm/kevin-calendar:<version> python -m kevincal.store.crypto
 ```
 
-Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-calendar/releases), then sign in with your Kevin login. If another Kevin app on the phone is signed in, Kevin Calendar opens signed in. The sign-in screen also has a demo that needs no server.
+Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-calendar/releases), then sign in with your Kevin login. If another Kevin app on the phone is signed in, you don't have to. The sign-in screen also has a demo that needs no server.
 
 ## Share and subscribe
 
-- **Sharing.** People at home can share calendars. For each calendar you choose who sees it and what they see.
-- **Subscriptions.** Show a calendar from a link, or a country's public holidays.
-- **Files.** Bring in calendar files from other apps, and save your calendars as files.
-- **Secret address.** Give a calendar an address that other programs can read. Anyone who has it can read that calendar, so make a new one if it gets out.
+People at home can share calendars. For each calendar you choose who sees it and what they see. You can also show a calendar from a link, or a country's public holidays, and you can import and save calendar files.
 
-Inviting guests, finding a time that suits everyone, and CalDAV are not there yet.
+To let another program read a calendar, give it a secret address. Anyone who has the address can read that calendar, so make a new one if it gets out.
+
+You can't invite guests or look for a time that suits everyone yet, and there is no CalDAV.
 
 With [Kevin Tasks](/apps/tasks/) on, each person sees their own open tasks between their events. You change them in Kevin Tasks.
 
@@ -49,6 +48,8 @@ To let people ask Kevin in a chat to add, move or delete an event, set `calendar
 
 ## Settings that depend on your cluster
 
-- **Another ingress controller.** The default annotations are for ingress-nginx. For another one, allow a body size of 14 MB in `calendar.ingressAnnotations`, for importing files. In `calendar.feedsIngressAnnotations`, keep paths under `/feeds/` out of the log, because they are the secret addresses.
-- **Sign-in limits.** Set `calendar.ingressNetwork` to your cluster's pod network if that is not in `10.0.0.0/8`. Otherwise the whole household shares one limit of sign-in tries.
-- **Calendars from hosts at home.** Name the hosts in `calendar.homeHosts`, and set `networkPolicies.egress: false`. The outbound rules close your home network otherwise.
+The default annotations are for ingress-nginx. For another controller, allow a body size of 14 MB in `calendar.ingressAnnotations`, for importing files. In `calendar.feedsIngressAnnotations`, keep paths under `/feeds/` out of the log, because they are the secret addresses.
+
+Set `calendar.ingressNetwork` to your cluster's pod network if that is not in `10.0.0.0/8`. Otherwise the whole household shares one limit of sign-in tries.
+
+To subscribe to calendars from hosts at home, name the hosts in `calendar.homeHosts` and set `networkPolicies.egress: false`, because the outbound rules close your home network.

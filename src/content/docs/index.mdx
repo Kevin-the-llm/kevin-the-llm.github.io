@@ -4,7 +4,7 @@ description: Kevin runs on your own Kubernetes cluster with a local model.
 template: splash
 editUrl: false
 hero:
-  tagline: He runs on your own Kubernetes cluster with a local model. He can chat, remember things, run errands, make pictures and use Home Assistant. Nothing leaves your network unless you add it.
+  tagline: He runs on your own Kubernetes cluster with a local model, and can chat, remember things, run errands, make pictures and use Home Assistant. Your data stays in your network unless you turn on a part that needs the internet.
   image:
     file: ../../assets/kevin.png
     alt: Kevin, a coral octopus
@@ -25,14 +25,14 @@ helm install kevin oci://ghcr.io/kevin-the-llm/charts/kevin \
   --version <chart version> --namespace kevin --values my-values.yaml
 ```
 
-## What's in the kit
+## The parts
 
-One Helm chart runs the server side. The apps and the wall are optional. Each part lives in its own repository.
+One Helm chart runs the server side. The apps and the wall are optional, and each has its own repository.
 
 <CardGrid>
   <LinkCard title="The chart" href="/start/install/" description="Installs Kevin on your cluster. Ollama, ComfyUI, Home Assistant, Kiwix, ntfy and web search are optional." />
   <LinkCard title="The services" href="/reference/services/" description="The errand runner and the tool servers that the chat calls." />
-  <LinkCard title="Kevin for Android" href="/apps/kevin/" description="Chat with Kevin or talk to him out loud. Errands, nudges and home screen widgets." />
+  <LinkCard title="Kevin for Android" href="/apps/kevin/" description="Chat with Kevin or talk to him out loud. It also has his errands and nudges, and home screen widgets." />
   <LinkCard title="Kevin Tasks" href="/apps/tasks/" description="To-dos with repeats and reminders, on your phone and in the browser." />
   <LinkCard title="Kevin Calendar" href="/apps/calendar/" description="A calendar for the household, on your phone and in the browser, with sharing and reminders." />
   <LinkCard title="Kevin Email" href="/apps/email/" description="Your Gmail or other mail, on your phone and in the browser. Kevin sums up, sorts and suggests replies." />
@@ -44,13 +44,13 @@ One Helm chart runs the server side. The apps and the wall are optional. Each pa
 
 <Steps>
 
-1. [Check what you need](/start/requirements/). A Kubernetes cluster with Helm 3, storage, an ingress and a network plugin that enforces NetworkPolicy. A GPU helps.
+1. [Check what you need](/start/requirements/). That is a Kubernetes cluster with Helm 3, storage, an ingress and a network plugin that enforces NetworkPolicy. A GPU makes Kevin much faster.
 
-2. [Make the secret](/start/install/#make-the-secret). A Kubernetes Secret holds Kevin's random keys.
+2. [Make the Secret](/start/install/#make-the-secret) that holds Kevin's random keys.
 
-3. [Write your values](/start/install/#write-your-values). Set your host name and time zone, and turn on the parts you want.
+3. [Write your values](/start/install/#write-your-values), with your host name, your time zone and the parts you want.
 
-4. [Install and sign in](/start/first-sign-in/). Install the chart and pull the model. Then type your host name into the Kevin app.
+4. [Install the chart, pull the model and sign in](/start/first-sign-in/) by typing your host name into the Kevin app.
 
 </Steps>
 
@@ -58,7 +58,7 @@ One Helm chart runs the server side. The apps and the wall are optional. Each pa
 
 ![The Kevin app: the home screen, a chat and the errands list](../../assets/screens/kevin-app.webp)
 
-Kevin, Kevin Calendar, Kevin Email, Kevin Tasks and Kevin Texts are built and signed in public CI. Add the F-Droid repo and they update like other apps, or download each APK from its Releases page.
+Kevin, Kevin Calendar, Kevin Email, Kevin Tasks and Kevin Texts are built and signed in public CI. You can get them from the F-Droid repo, which also keeps them up to date, or download each APK from its Releases page.
 
 In F-Droid, open Settings, then Repositories, and tap +. Add this address:
 
@@ -70,13 +70,7 @@ See [F-Droid repo](/apps/fdroid/) for more.
 
 ## Privacy
 
-Kevin keeps your data on your own hardware.
-
-- **Local model.** Ollama runs the chat model on your hardware. Kevin does not call a cloud AI.
-- **Closed network.** Every pod accepts calls only from the parts that need it.
-- **Signed-in callers only.** Each tool call carries the person's chat login, set by the chat server and not by the model.
-
-Read the [security model](/project/security/) for the details.
+Ollama runs the chat model on your own hardware, and Kevin doesn't call a cloud AI. Every pod accepts calls only from the parts that need it. The chat server adds the signed-in person's address to each tool call, so the model can't pretend to be someone else. The [security model](/project/security/) has the details.
 
 ## If you connect Google
 
@@ -86,4 +80,4 @@ You can use the Kevin apps without a Google account. If you connect one, you cho
 - **Kevin Tasks** reads your Google Tasks, to copy the lists you pick into it.
 - **Kevin Email** reads, sends and changes your Gmail, because it is a mail app. It can also read your Google contacts, to suggest people when you write.
 
-The data goes to your phone and your own server, never to the Kevin project. The [privacy policy](/project/privacy/) says what is kept and how to end the access. See also the [terms of use](/project/terms/).
+The data goes to your phone and your own server. The Kevin project never gets it. The [privacy policy](/project/privacy/) says what is kept and how to end the access, and there are [terms of use](/project/terms/).

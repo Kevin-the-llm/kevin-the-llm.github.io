@@ -11,16 +11,19 @@ The Kevin app is how most people in the house will use Kevin. It needs LibreChat
 
 ## What it has
 
-- **Home.** Kevin says hello and shows what is waiting for you: his questions, with Allow and Deny, and what he found.
-- **Chats.** Talk to Kevin by typing. Pictures and clips he makes show in the chat.
-- **Talk.** A spoken conversation, with the camera on if you want Kevin to see something.
-- **"Hey Kevin".** Talk to him without touching the phone. See [below](#hey-kevin).
-- **Memory.** What Kevin remembers, and the questions he asks first. See [Kevin's memory](/apps/memory/).
-- **Errands.** What Kevin watches for you. Each errand has an Undo button.
-- **Diary.** Everything the errand runner did for you, newest first.
-- **Reminders.** "Remind me at 5" rings at 5, also without a connection.
-- **Morning summary and nudges.** One short message when your quiet hours end, with what the day holds. During the day a nudge comes only for something due soon, at most four messages a day with the summary. You can mute words and set your own quiet hours.
-- **Widgets.** An "Ask Kevin" bar and a square Kevin for the home screen. The widgets show no data and never use the network.
+The home screen shows what is waiting for you, such as a question from Kevin or something he found. From there you can:
+
+- type to Kevin, or have a spoken conversation, with the camera on if you want him to see something
+- talk to him without touching the phone, with ["Hey Kevin"](#hey-kevin)
+- see what he watches for you, and undo it
+- read the diary of everything the errand runner did for you
+- see and change what he [remembers](/apps/memory/)
+
+"Remind me at 5" rings at 5 even if the phone has no connection.
+
+When your quiet hours end, Kevin sends a short summary of the day. After that he only sends a nudge when something is due soon. You get four messages a day at most, and you can mute words and set your own quiet hours.
+
+There are two home screen widgets, an "Ask Kevin" bar and a square Kevin. They show no data and never use the network.
 
 Errands, nudges, muted words and quiet hours are for the people in the chart's `owners` list. Everyone else can chat, talk and have reminders.
 
@@ -39,21 +42,21 @@ If another Kevin app on the phone is already signed in, Kevin opens signed in an
 
 To look around without a server, tap **Try the demo** on the address screen. It has made-up chats and errands, and sends nothing.
 
-The app reads `https://<your address>/.well-known/kevin` to find the errand runner and ntfy. It never guesses a host name, and it only uses `https` addresses. With no errand runner listed, the chat still works, but errands, voice and weather do not.
+The app reads `https://<your address>/.well-known/kevin` to find the errand runner and ntfy. It only uses `https` addresses. If the list has no errand runner, you can chat, but errands, voice and weather are off.
 
 ## Certificates
 
-A public certificate, such as one from Let's Encrypt, works with nothing more to do.
-
-Your own certificate authority works too. See [Addresses and certificates](/configure/addresses/#your-own-certificate-authority).
+With a public certificate, such as one from Let's Encrypt, there is nothing to set up. If you have your own certificate authority, see [Addresses and certificates](/configure/addresses/#your-own-certificate-authority).
 
 ## "Hey Kevin"
 
 Kevin can listen for his name. Choose when, in the settings:
 
-- **Off.** He listens only after a tap or a held button. This is how it starts.
-- **Charging.** He listens while the phone or tablet is on a charger or a dock.
-- **Always.** He also listens on battery, which drains it faster.
+| Setting | When he listens |
+| --- | --- |
+| Off, the default | Only after a tap or a held button |
+| Charging | While the phone or tablet is on a charger or a dock |
+| Always | On battery too, which drains it faster |
 
 It needs Android 12 or newer, and Kevin has to be the digital assistant app: Settings, Apps, Default apps, Digital assistant app. He doesn't know who speaks, so a guest or the TV can wake him too. The sound stays on the device until he hears his name.
 

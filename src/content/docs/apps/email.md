@@ -28,7 +28,7 @@ docker run --rm ghcr.io/kevin-the-llm/kevin-mail:<version> python -m kevinmail.s
 
 Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-email/releases), then sign in with your Kevin login. If another Kevin app on the phone is signed in, Kevin Email opens signed in. The sign-in screen also has a demo that needs no server.
 
-Run it for your home network and VPN only, not open to the internet.
+Run it for your home network and [VPN](/configure/away-from-home/) only, not open to the internet.
 
 ## Your mailbox
 

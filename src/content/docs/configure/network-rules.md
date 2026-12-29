@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-The chart closes Kevin's pods to each other with NetworkPolicy (`networkPolicies.enabled`, on by default). Your network plugin has to enforce NetworkPolicy for this to do anything.
+The chart closes Kevin's pods to each other with NetworkPolicy (`networkPolicies.enabled`, on by default). The rules only work if your network plugin enforces NetworkPolicy.
 
 ## Inbound
 

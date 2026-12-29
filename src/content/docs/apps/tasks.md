@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-Kevin Tasks is a to-do app for Android and the browser. It has lists, subtasks, repeating tasks, deadlines and reminders. It also works without a connection, and passes your changes on later.
+Kevin Tasks is a to-do app for Android and the browser. It has lists, subtasks, repeating tasks, deadlines and reminders. Without a connection you can keep using it, and it sends your changes later.
 
 ![Kevin Tasks: a list with a repeating task and a trip with subtasks, and the page of one task](../../../assets/screens/kevin-tasks.webp)
 
@@ -28,13 +28,11 @@ The server encrypts the tasks it stores. Make its key with the image version in 
 docker run --rm ghcr.io/kevin-the-llm/kevin-tasks:<version> python -m kevintasks.store.crypto
 ```
 
-Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-tasks/releases), then sign in with your Kevin login. If another Kevin app on the phone is signed in, Kevin Tasks opens signed in. The sign-in screen also has a demo that needs no server.
+Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-tasks/releases), then sign in with your Kevin login. If another Kevin app on the phone is signed in, you don't have to. The sign-in screen also has a demo that needs no server.
 
-A few settings depend on your cluster:
+Set `tasks.ingressNetwork` to your cluster's pod network if that is not in `10.0.0.0/8`. Otherwise the whole household shares one limit of sign-in tries. The default `tasks.ingressAnnotations` are for ingress-nginx, so set your own if you use another controller.
 
-- **Sign-in limits.** Set `tasks.ingressNetwork` to your cluster's pod network if that is not in `10.0.0.0/8`. Otherwise the whole household shares one limit of sign-in tries.
-- **Backup.** Everything is in one file, `/data/kevintasks.db`, on the volume of the tasks service. Add that volume to your [backup](/configure/backup/). Tasks can't be read without the key.
-- **Another ingress controller.** The default `tasks.ingressAnnotations` are for ingress-nginx. Set your own for another one.
+All tasks are in one file, `/data/kevintasks.db`, on the volume of the tasks service. [Back it up](/configure/backup/) together with the key.
 
 ## Kevin and your tasks
 
@@ -80,4 +78,4 @@ Each person can then log in with their Habitica username and password in the app
 
 You pick which lists are in Habitica. When both sides changed the same thing, the change in Kevin wins.
 
-With an account connected, a **Habits** tab shows your Habits from Habitica. Tap plus or minus to score one, or add, change and delete them there. Each tap needs a connection to your server. Rewards and challenges stay in Habitica.
+With an account connected, a Habits tab shows your Habits from Habitica. Tap plus or minus to score one, or add, change and delete them there. Each tap needs a connection to your server. Rewards and challenges stay in Habitica.

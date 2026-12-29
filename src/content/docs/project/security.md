@@ -19,7 +19,7 @@ A person is known by the whole email address of their chat account. Make account
 
 Texts and web pages hold words that other people wrote, and those words might try to give Kevin orders. The Kevin apps send texts and mail only to a prompt that has no tools, and mark them as data. What Kevin reads for his memory is also read without tools.
 
-A web page could tell Kevin to put private facts in an address and open it. So he opens only pages that his search found or, with LibreChat, that a person linked. The words of a search still go to the search engines.
+A web page could tell Kevin to put private facts in an address and open it, so he opens only pages that his search found or, with LibreChat, that a person linked. The words of a search still go to the search engines.
 
 ## The network
 
@@ -31,4 +31,4 @@ Images, the chart and APKs are built in public CI with signed build provenance. 
 
 ## Report a problem
 
-Report a security problem privately, with GitHub's private vulnerability reporting on the repository it affects. Please don't open a public issue. See [SECURITY.md](https://github.com/kevin-the-llm/.github/blob/main/SECURITY.md).
+Report a security problem privately, with GitHub's private vulnerability reporting on the repository it affects. Please don't open a public issue for it. The steps are in [SECURITY.md](https://github.com/kevin-the-llm/.github/blob/main/SECURITY.md).

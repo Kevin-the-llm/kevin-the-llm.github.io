@@ -21,7 +21,7 @@ ollama:
   externalUrl: http://ollama.example:11434
 ```
 
-Without a graphics card, set `ollama.gpu.enabled: false`. Answers will be slow.
+Without a graphics card, set `ollama.gpu.enabled: false` and expect slow answers.
 
 ## ComfyUI
 

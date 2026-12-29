@@ -22,27 +22,23 @@ texts:
 
 `relayHost` is the secure chat relay. `linksHost` finds the place behind a short Google Maps link so a text can show a place card, without the phone asking Google.
 
-Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-texts/releases), then sign in with your Kevin login. If another Kevin app on the phone is signed in, there is nothing to type. Secure chat is one switch after that, with a login of its own.
+Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://github.com/kevin-the-llm/kevin-texts/releases), then sign in with your Kevin login. If another Kevin app on the phone is signed in, there is nothing to type. You then turn on secure chat with a switch. It has a login of its own.
 
 Without a server, **Try the demo** on Kevin's sign-in screen gives made-up answers that never leave the phone.
 
 ## Everyday texting
 
-- **Reactions.** Press and hold a text and pick an emoji. iPhones and Google Messages show it as a reaction.
-- **Pins and a widget.** Press and hold a chat to pin it to the top. A small home screen widget opens one chat.
-- **Archive.** Swipe a chat to archive it. A new message brings it back.
-- **Group names.** Name a group text in its details. Only you see the name.
-- **Spam & blocked.** At the top of the settings, with a count of new texts.
+Press and hold a text to react with an emoji, which iPhones and Google Messages show as a reaction. Press and hold a chat to pin it to the top, or swipe it to archive it until a new message comes. You can name a group text in its details, and only you see the name.
+
+"Spam & blocked" is at the top of the settings, with a count of new texts. A small home screen widget opens one chat.
 
 ## Secure chat
 
-Messages are encrypted on the phones with MLS (RFC 9420) and a post-quantum ciphersuite. The relay passes sealed messages between phones and can't read them.
-
-The relay can still see which accounts are in a chat and when a message was sent. It can't see the words or the chat's name.
+Messages are encrypted on the phones with MLS (RFC 9420) and a post-quantum ciphersuite. The relay passes them between phones without being able to read the words or the chat's name. It can see which accounts are in a chat and when a message was sent.
 
 To check that nobody is in the middle, compare safety numbers. The chat menu shows 60 digits and a QR code for each person. The same number on both phones means the chat is safe. If someone's key changes, the chat warns you until you compare again.
 
-A **private chat** is a secure chat where Kevin is off for good. It opens only after your fingerprint or PIN, and screenshots of it come out black.
+A private chat is a secure chat where Kevin can never be turned on. It opens only after your fingerprint or PIN, and screenshots of it come out black.
 
 ## Kevin and your texts
 
@@ -61,7 +57,7 @@ If you run an agent that repairs your server, or one that watches security news,
 | Repair agent | `texts.builder.people` | `RELAY_BUILDER_SECRET` |
 | Security agent | `texts.security.people` | `RELAY_SECURITY_SECRET` |
 
-Each key needs at least 32 random characters, and the two must differ. People then turn on **Builder chat** or **Security chat** in the settings. The [kevin-texts README](https://github.com/kevin-the-llm/kevin-texts#secure-chat) says how to connect an agent.
+Each key needs at least 32 random characters, and the two must differ. People then turn on "Builder chat" or "Security chat" in the settings. The [kevin-texts README](https://github.com/kevin-the-llm/kevin-texts#secure-chat) says how to connect an agent.
 
 ## Group text search
 

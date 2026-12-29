@@ -10,7 +10,7 @@ Kevin is an AI assistant for a household. You run him on your own Kubernetes clu
 He can:
 
 - answer questions and keep a chat history
-- remember facts you ask him to keep
+- remember facts you ask him to keep, and more if you turn on [his memory](/apps/memory/)
 - run errands, like "tell me when this page changes" or "remind me tomorrow at 5"
 - send a short summary each morning, and a nudge when something is due soon
 - make pictures, edit a picture you send, and make short videos (with ComfyUI)

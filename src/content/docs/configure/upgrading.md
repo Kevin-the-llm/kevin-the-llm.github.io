@@ -7,6 +7,8 @@ sidebar:
 
 Each chart version runs one kevin-server release, listed as `appVersion` in the chart. To try another kevin-server release without a new chart, set `kevinServer.version`.
 
+[Make a backup](/configure/backup/) first. An upgrade can change a database so that the older version can't read it.
+
 To upgrade:
 
 ```sh

@@ -33,7 +33,7 @@ Install the app from the [F-Droid repo](/apps/fdroid/) or [Releases](https://git
 A few settings depend on your cluster:
 
 - **Sign-in limits.** Set `tasks.ingressNetwork` to your cluster's pod network if that is not in `10.0.0.0/8`. Otherwise the whole household shares one limit of sign-in tries.
-- **Backup.** Everything is in one file, `/data/kevintasks.db`, on the volume of the tasks service. Add that volume to your backup. Tasks can't be read without the key.
+- **Backup.** Everything is in one file, `/data/kevintasks.db`, on the volume of the tasks service. Add that volume to your [backup](/configure/backup/). Tasks can't be read without the key.
 - **Another ingress controller.** The default `tasks.ingressAnnotations` are for ingress-nginx. Set your own for another one.
 
 ## Kevin and your tasks

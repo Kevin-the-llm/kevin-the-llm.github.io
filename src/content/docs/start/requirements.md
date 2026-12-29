@@ -28,4 +28,6 @@ MongoDB runs without a login and depends on the chart's network rules to keep ot
 
 Pick a host name for the chat, like `kevin.example.com`, and one for the errand runner, like `errands.example.com`. Kevin Calendar, Kevin Email, Kevin Tasks and Kevin Texts want their own hosts too, if you turn them on. You need TLS certificates for each one. Let's Encrypt works.
 
+Kevin is for your home network. To use him elsewhere, see [Away from home](/configure/away-from-home/).
+
 Next: [install the chart](/start/install/).

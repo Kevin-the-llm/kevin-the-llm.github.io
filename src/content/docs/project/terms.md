@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-These terms cover the Kevin apps: Kevin, Kevin Calendar, Kevin Email, Kevin Tasks and Kevin Texts. By using them you agree to these terms.
+These terms cover the Kevin apps: Kevin, Kevin Calendar, Kevin Email, Kevin Maps, Kevin Tasks and Kevin Texts. By using them you agree to these terms.
 
 ## The software
 

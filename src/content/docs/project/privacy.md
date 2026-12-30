@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-This policy covers the Android apps Kevin, Kevin Calendar, Kevin Email, Kevin Tasks and Kevin Texts, from Google Play, F-Droid or GitHub Releases, and the websites of these apps that your own server runs.
+This policy covers the Android apps Kevin, Kevin Calendar, Kevin Email, Kevin Maps, Kevin Tasks and Kevin Texts, from Google Play, F-Droid or GitHub Releases, and the websites of these apps that your own server runs.
 
 ## Summary
 
@@ -18,6 +18,12 @@ Each app sends your data to the server address you type when you set it up. What
 - **Kevin** sends your chats, the photos you share, and your voice while you talk to Kevin, so the server can answer. The camera and microphone are used only while you use those features, with one exception. If you turn on "Hey Kevin", the phone listens for his name, always or only while it charges, as you choose. That sound is checked on the phone and not saved, and none is sent until the phone hears the name.
 - **Kevin Calendar** sends your calendars and events to your server, which stores their words encrypted, and keeps an encrypted copy on the phone so it works offline. When you subscribe to a calendar from a link, your server fetches it from that address.
 - **Kevin Email** gets and sends your mail through your server's mail service, and keeps an encrypted copy of recent mail on the phone so it opens quickly. If you allow it, the phone reads its own contacts to suggest people to write to. Those stay on the phone.
+- **Kevin Maps** reads your location while you use the map or a trip, and with the screen off only during a trip. It asks your own server for the pictures of the map you look at, for places near the middle of the map, and for routes. So your location goes to your server when a search or a route starts where you are. Your server works out the answers and keeps no record of where you were or went. No company gets your location or your trips. These cases have more to know:
+  - your server keeps the places you save and your recent searches, encrypted, until you delete them in the app;
+  - during a trip, the phone keeps the map along your route, and deletes it when the trip ends;
+  - the microphone is used only while you talk to Kevin. The sound goes to your server, which turns it into words and doesn't keep it. Kevin reads the sentence and gets no location;
+  - when you ask about something in your calendar, your server looks in your own Kevin Calendar;
+  - when you tap to look up opening hours that the map lacks, the name and town of that business go to your server's web search, and from there to search engines.
 - **Kevin Tasks** sends your lists and tasks to your server, which stores them encrypted, and keeps a copy on the phone so it works offline. When you connect Habitica, your server keeps your Habitica login encrypted, and sends Habitica the tasks of the lists you pick: their titles, details, subtasks, dates, repeats and difficulty, and when you finish them. It also sends the Habits that you add, change, score or delete in Kevin Tasks, and keeps no copy of them.
 - **Kevin Texts** is your phone's texting app, so it reads, sends and stores your SMS and MMS messages and reads your contacts to show names. These stay on the phone. A text goes to your server only in these cases:
   - when you tap a Kevin button;

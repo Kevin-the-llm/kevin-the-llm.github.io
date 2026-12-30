@@ -15,6 +15,8 @@ Each part accepts calls only from the parts that need it. A pod in the release w
 
 With `networkPolicies.egress` on, the database, memories, group text and Kiwix can't reach anything. Kevin Email, Kevin Calendar, Kevin Tasks, link previews and web search can reach the internet, but no address in your home network. In the cluster they reach only the Kevin parts they need.
 
+Kevin Maps sees where people go, so the parts that see a trip can't reach the internet. Only two parts can: the monthly build, which downloads the map, and the one that downloads road news for the whole state. Neither sees a trip.
+
 The inbox reaches only Kevin's own parts, as long as the chart runs Ollama. With an Ollama of your own (`ollama.externalUrl`), the inbox has no outbound rule.
 
 The outbound rules name address ranges, and clusters differ in how they apply them. If mail, link previews or web search stop working, or your mail server is on your home network, set `networkPolicies.egress: false`.

@@ -13,13 +13,13 @@ You don't need exact words. These are examples of what works, typed or spoken in
 | --- | --- |
 | "Play some calm piano" | YouTube Music plays on this phone |
 | "Skip this one", "Louder", "Pause" | Controls the music that is playing |
-| "Take me to the library in Springfield" | Google Maps starts directions |
+| "Take me to the library in Springfield" | Kevin Maps starts directions, or Google Maps on a phone without it |
 | "Walk me to the train station" | The same, on foot. Biking works too |
 | "Set a timer for 12 minutes for the pasta" | A timer in the phone's clock app |
 | "Wake me up at 6:30" | An alarm in the phone's clock app |
 | "Find the Netflix app" | A card that opens the app store |
 
-Kevin does these on the phone or tablet you are talking to, so they need the Kevin app and don't work on the web page. Music needs YouTube Music, and directions need Google Maps. He can't start YouTube Music on a TV or a speaker. A timer is 24 hours at most.
+Kevin does these on the phone or tablet you are talking to, so they need the Kevin app and don't work on the web page. Music needs YouTube Music, and directions need [Kevin Maps](/apps/maps/) or Google Maps. He can't start YouTube Music on a TV or a speaker. A timer is 24 hours at most.
 
 ## Weather
 

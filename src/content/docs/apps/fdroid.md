@@ -2,10 +2,10 @@
 title: F-Droid repo
 description: Install and update the Kevin apps with F-Droid.
 sidebar:
-  order: 9
+  order: 10
 ---
 
-The Kevin F-Droid repo has Kevin, Kevin Calendar, Kevin Email, Kevin Tasks and Kevin Texts. Once it's added, F-Droid installs and updates them like any other app.
+The Kevin F-Droid repo has Kevin, Kevin Calendar, Kevin Email, Kevin Maps, Kevin Tasks and Kevin Texts. Once it's added, F-Droid installs and updates them like any other app.
 
 ## Add it
 

@@ -37,6 +37,8 @@ Some optional parts need more keys in the same Secret.
 | `KEVINCAL_LIBRECHAT_EMAIL`, `KEVINCAL_LIBRECHAT_PASSWORD` | Optional, see [Kevin's help](/apps/calendar/#kevins-help) |
 | `KEVINMAIL_STORE_KEY` | Kevin Email, see [Turn it on](/apps/email/#turn-it-on) |
 | `KEVINMAIL_LIBRECHAT_EMAIL`, `KEVINMAIL_LIBRECHAT_PASSWORD` | Optional, see [Kevin's help](/apps/email/#kevins-help) |
+| `KEVINMAPS_STORE_KEY` | Optional, see [Saved places](/apps/maps/#saved-places) |
+| `KEVINMAPS_LIBRECHAT_EMAIL`, `KEVINMAPS_LIBRECHAT_PASSWORD` | Optional, see [Ask Kevin](/apps/maps/#ask-kevin) |
 | `PUSH_TOPICS_JSON` | ntfy, see [Push messages](/configure/add-ons/#push-messages) |
 | `RELAY_BUILDER_SECRET`, `RELAY_SECURITY_SECRET` | Optional, see [Your own agents](/apps/texts/#your-own-agents) |
 | `NUDGE_AGENT_ID`, `NUDGE_API_KEY` | Optional, see [Friendlier nudges](/configure/add-ons/#friendlier-nudges) |
@@ -73,6 +75,7 @@ Turn on the optional parts you want in your values:
 | Web search | `webSearch.enabled` | A private SearXNG for web answers |
 | Kevin Calendar | `calendar.enabled` | The calendar's server and website |
 | Kevin Email | `mail.enabled` | The mail service and website |
+| Kevin Maps | `maps.enabled` | The map, search and directions, and their website |
 | Kevin Tasks | `tasks.enabled` | The to-do app's server and website |
 | Kevin Texts | `texts.enabled` | The secure chat relay and link previews |
 

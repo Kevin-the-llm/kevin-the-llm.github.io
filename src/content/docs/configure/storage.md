@@ -17,6 +17,8 @@ Each part that keeps data gets a volume of its own. The standard install asks fo
 | Open WebUI | `openWebui.storage` | 5Gi |
 | Kevin Email | `mail.storage` | 20Gi |
 | Kevin Calendar | `calendar.storage` | 5Gi |
+| Kevin Maps, the map | `maps.storage` | 100Gi |
+| Kevin Maps, saved places | `maps.placesStorage` | 1Gi |
 | Kevin Tasks | `tasks.storage` | 2Gi |
 | Memories | `memory.storage` | 2Gi |
 | Kevin Texts' relay | `texts.relayStorage` | 2Gi |

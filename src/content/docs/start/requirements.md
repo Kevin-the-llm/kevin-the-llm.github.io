@@ -23,7 +23,7 @@ MongoDB runs without a login and depends on the chart's network rules to keep ot
 
 ## Host names
 
-Pick a host name for the chat, like `kevin.example.com`, and one for the errand runner, like `errands.example.com`. Kevin Calendar, Kevin Email, Kevin Tasks and Kevin Texts want their own hosts too, if you turn them on. Each one needs a TLS certificate, for example from Let's Encrypt. See [Addresses and certificates](/configure/addresses/).
+Pick a host name for the chat, like `kevin.example.com`, and one for the errand runner, like `errands.example.com`. Kevin Calendar, Kevin Email, Kevin Maps, Kevin Tasks and Kevin Texts want their own hosts too, if you turn them on. Each one needs a TLS certificate, for example from Let's Encrypt. See [Addresses and certificates](/configure/addresses/).
 
 Kevin is for your home network. To use him elsewhere, see [Away from home](/configure/away-from-home/).
 

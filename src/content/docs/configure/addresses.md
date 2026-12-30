@@ -16,6 +16,7 @@ The Kevin apps only talk to `https` addresses. With `ingress.enabled: true`, the
 | Push messages | `ntfy.baseUrl` |
 | Kevin Email | `mail.host` |
 | Kevin Calendar | `calendar.host` |
+| Kevin Maps | `maps.host` |
 | Kevin Tasks | `tasks.host` |
 | Kevin Texts | `texts.relayHost`, `texts.linksHost` |
 
@@ -28,7 +29,7 @@ You can sign the certificates yourself, for names like `kevin.home`. Every phone
 First install the CA on the phone: Settings, Security, Encryption & credentials, Install a certificate, CA certificate. The names differ a little between phones. Then tell the apps to trust it:
 
 - The Kevin app finds the CA when you type the address, shows its name and asks once.
-- Kevin Calendar, Kevin Email, Kevin Tasks and Kevin Texts have a switch on the sign-in screen, "Trust certificates installed on this phone". It is off at first.
+- Kevin Calendar, Kevin Email, Kevin Maps, Kevin Tasks and Kevin Texts have a switch on the sign-in screen, "Trust certificates installed on this phone". It is off at first.
 
 You only do this in the first app. When another Kevin app opens with the login that is already on the phone, it takes over the setting.
 
@@ -62,6 +63,8 @@ Send these paths to these services. Where two paths fit, the longer one has to w
 | | `/` | `kevin-mail-web:8080` |
 | `calendar.host` | `/v1/` and `/feeds/` | `kevin-calendar:8080` |
 | | `/` | `kevin-calendar-web:8080` |
+| `maps.host` | `/v1/` | `kevin-maps:8080` |
+| | `/` | `kevin-maps-web:8080` |
 | `tasks.host` | `/v1/` | `kevin-tasks:8080` |
 | | `/` | `kevin-tasks-web:8080` |
 | `texts.relayHost` | `/` | `kevin-secure-relay:9800` |

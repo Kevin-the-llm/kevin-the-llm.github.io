@@ -7,7 +7,7 @@ sidebar:
 
 Kevin Maps has a map, search and directions, on Android and in the browser. Your own server works out every search and every route, so no company learns where you go. On Android it also guides you turn by turn.
 
-The map covers Iowa, Illinois, Minnesota, Missouri, Nebraska, South Dakota and Wisconsin. Traffic jams are not in it yet, so the times are for a free road.
+The map covers Iowa, Illinois, Minnesota, Missouri, Nebraska, South Dakota and Wisconsin. It knows traffic jams only on Iowa's freeways and a few other Iowa highways. Everywhere else, the times are for a free road.
 
 ## Turn it on
 
@@ -49,7 +49,7 @@ Then restart the `kevin-maps` deployment. Everything else works without the key.
 - **Turn by turn.** The app shows and says each turn, also while the screen is off. When you leave the route, it asks your server for a new one.
 - **Without a connection.** The route and the map along it are on your phone until the trip ends. You can follow it to the end, but the app can't find a new route until your phone reaches the server again.
 - **Stops.** Search for gas, food, a restroom or anything else along the route. Each result says how many minutes it adds, and a tap adds the stop.
-- **Closed roads, in Iowa.** Routes go around closed roads, and show crashes, roadwork, snow and ice. The server downloads this from the Iowa DOT every five minutes, for the whole state. It never tells them about a trip.
+- **Closed roads and traffic jams.** In Iowa and Minnesota, routes go around closed roads, and show crashes and roadwork. Snow and ice also show in Nebraska, South Dakota, Wisconsin and Illinois. Slow traffic shows on Iowa's freeways, where the state has sensors. The server downloads all of this from the Iowa DOT every five minutes, for whole states. It never tells them about a trip.
 
 ## Ask Kevin
 

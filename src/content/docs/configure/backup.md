@@ -67,7 +67,7 @@ Save this next to it as `backup-kevin.sh`:
 # Copies each of Kevin's volumes into a .tar.gz file in this folder.
 set -e
 for volume in librechat mongodb openwebui memory-mcp errand-runner inbox \
-              calendar mail tasks secure-relay ntfy; do
+              calendar mail maps-store tasks secure-relay ntfy; do
   if ! kubectl -n kevin get pvc "kevin-$volume" > /dev/null 2>&1; then
     continue   # this part is off
   fi

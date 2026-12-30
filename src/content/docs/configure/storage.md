@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-Each part that keeps data gets a volume of its own. The standard install asks for about 120 GB, most of it for the chat models. With every part on, it is about 450 GB.
+Each part that keeps data gets a volume of its own. The standard install asks for about 120 GB, most of it for the chat models. With every part on, it is about 550 GB.
 
 | Part | Value | Default |
 | --- | --- | --- |

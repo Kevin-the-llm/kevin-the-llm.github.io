@@ -11,7 +11,7 @@ sidebar:
 
 ## What to back up
 
-You need the `my-values.yaml` you installed with, the Secret, and the volumes in the table below. Kevin Email, Kevin Calendar and Kevin Tasks encrypt what they store with keys from the Secret, so their volumes are useless without it.
+You need the `my-values.yaml` you installed with, the Secret, and the volumes in the table below. Kevin Email, Kevin Calendar, Kevin Maps and Kevin Tasks encrypt what they store with keys from the Secret, so their volumes are useless without it.
 
 | Volume | What is on it |
 | --- | --- |
@@ -22,12 +22,13 @@ You need the `my-values.yaml` you installed with, the Secret, and the volumes in
 | `kevin-errand-runner` | Errands |
 | `kevin-inbox` | What the inbox keeps for [Kevin's memory](/apps/memory/) |
 | `kevin-calendar`, `kevin-mail`, `kevin-tasks` | Events, mail and tasks |
+| `kevin-maps-store` | Saved places of Kevin Maps |
 | `kevin-secure-relay` | The relay of Kevin Texts' secure chat |
 | `kevin-ntfy` | Push messages |
 
 You only have the volumes of the parts you turned on. The names start with the release name, which is `kevin` in this guide.
 
-`kevin-ollama`, `kevin-comfyui` and `kevin-kiwix` hold big downloads that you can get again. `kevin-group-text-mcp` is built again from your phones' text backups.
+`kevin-ollama`, `kevin-comfyui` and `kevin-kiwix` hold big downloads that you can get again. `kevin-maps` holds the map, which a build makes again. `kevin-group-text-mcp` is built again from your phones' text backups.
 
 ## Make a backup
 
@@ -66,7 +67,7 @@ Save this next to it as `backup-kevin.sh`:
 # Copies each of Kevin's volumes into a .tar.gz file in this folder.
 set -e
 for volume in librechat mongodb openwebui memory-mcp errand-runner inbox \
-              calendar mail tasks secure-relay ntfy; do
+              calendar mail maps-store tasks secure-relay ntfy; do
   if ! kubectl -n kevin get pvc "kevin-$volume" > /dev/null 2>&1; then
     continue   # this part is off
   fi
@@ -177,4 +178,4 @@ helm uninstall kevin --namespace kevin
 
 The Secret stays, because the chart didn't make it. Disks that you kept show as `Released` in `kubectl get pv`. A new install doesn't use them. It starts empty, and you restore your backup into it. Delete the kept disks yourself when you no longer need them.
 
-To remove the Secret as well, delete the namespace with `kubectl delete namespace kevin`. Kevin Email, Kevin Calendar and Kevin Tasks can't read their backups without it, so check that you have your copy.
+To remove the Secret as well, delete the namespace with `kubectl delete namespace kevin`. Kevin Email, Kevin Calendar, Kevin Maps and Kevin Tasks can't read their backups without it, so check that you have your copy.

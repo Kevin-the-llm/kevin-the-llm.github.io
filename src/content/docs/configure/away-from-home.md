@@ -38,6 +38,7 @@ This is the default. Separate several networks with commas. The setting only cha
 | --- | --- |
 | Kevin Calendar | You see your events and can change them. The changes are sent when the phone reaches home again. |
 | Kevin Tasks | The same for your tasks. Reminders still ring. |
+| Kevin Maps | A trip that you already started. Searches and new routes need the server. |
 | Kevin Texts | Normal texts. Secure chat and Kevin's help need the server. |
 | Kevin | Reminders that are already on the phone still ring. Chats and errands need the server. |
 

@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-Each part that keeps data gets a volume of its own. The standard install asks for about 120 GB, most of it for the chat models. With every part on, it is about 450 GB.
+Each part that keeps data gets a volume of its own. The standard install asks for about 120 GB, most of it for the chat models. With every part on, it is about 550 GB.
 
 | Part | Value | Default |
 | --- | --- | --- |
@@ -17,6 +17,8 @@ Each part that keeps data gets a volume of its own. The standard install asks fo
 | Open WebUI | `openWebui.storage` | 5Gi |
 | Kevin Email | `mail.storage` | 20Gi |
 | Kevin Calendar | `calendar.storage` | 5Gi |
+| Kevin Maps, the map | `maps.storage` | 100Gi |
+| Kevin Maps, saved places | `maps.placesStorage` | 1Gi |
 | Kevin Tasks | `tasks.storage` | 2Gi |
 | Memories | `memory.storage` | 2Gi |
 | Kevin Texts' relay | `texts.relayStorage` | 2Gi |

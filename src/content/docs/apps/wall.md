@@ -2,7 +2,7 @@
 title: Kevin Wall
 description: A kitchen screen for MagicMirror on a Raspberry Pi.
 sidebar:
-  order: 8
+  order: 9
 ---
 
 Kevin Wall is a [MagicMirror²](https://magicmirror.builders/) module for a 1920 x 1080 screen, made for a Raspberry Pi. The left third shows today: Kevin on his hill with a speech bubble, the date, the weather, today's events and what comes next. The right side has a to-do card for each person and a three-week calendar.

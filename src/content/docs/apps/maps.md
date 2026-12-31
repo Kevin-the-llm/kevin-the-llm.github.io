@@ -51,6 +51,14 @@ Then restart the `kevin-maps` deployment. Everything else works without the key.
 - **Stops.** Search for gas, food, a restroom or anything else along the route. Each result says how many minutes it adds, and a tap adds the stop.
 - **Closed roads and traffic jams.** In Iowa and Minnesota, routes go around closed roads, and show crashes and roadwork. Snow and ice also show in Nebraska, South Dakota, Wisconsin and Illinois. Slow traffic shows on Iowa's freeways, where the state has sensors. The server downloads all of this from the Iowa DOT every five minutes, for whole states. It never tells them about a trip.
 
+## Share a trip
+
+During a trip on Android, tap the button with the two people and pick who can see it. They see on their map where you are and when you arrive, on Android or in the browser. It stops by itself when the trip ends, and you can stop it earlier with the same button.
+
+- Only people in `users` can be picked, after they have opened Kevin Maps once. There are no links for others.
+- It needs the key for [saved places](#saved-places), because the server keeps the names encrypted.
+- Without a connection, the others keep seeing your last position and how old it is, for up to 30 minutes.
+
 ## Ask Kevin
 
 Type a sentence like "coffee on the way home", or say it on the phone. Kevin reads only the sentence. The app finds the places and the way, and a trip starts only after your tap.

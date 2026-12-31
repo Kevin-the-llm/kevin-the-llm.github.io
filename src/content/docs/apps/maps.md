@@ -59,6 +59,14 @@ During a trip on Android, tap the button with the two people and pick who can se
 - It needs the key for [saved places](#saved-places), because the server keeps the names encrypted.
 - Without a connection, the others keep seeing your last position and how old it is, for up to 30 minutes.
 
+## Share where you are
+
+Open "People" in the menu to share your place without a trip: for an hour, for today, or until you stop. The same page shows who shares with you, also in the browser. Sharing itself needs the Android app.
+
+- Your phone tells where it is when you open the app and about every 15 minutes, and less often while it lies still. So the place can be some minutes old, and the page says how old.
+- To go on while the app is closed, Android needs "Allow all the time". The app explains it when you share for the first time.
+- Away from home, the phone needs your [VPN](/configure/away-from-home/) to reach the server.
+
 ## Ask Kevin
 
 Type a sentence like "coffee on the way home", or say it on the phone. Kevin reads only the sentence. The app finds the places and the way, and a trip starts only after your tap.

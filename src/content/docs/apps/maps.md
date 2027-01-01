@@ -20,7 +20,7 @@ maps:
   users: [jane.doe@example.com, sam.doe@example.com]
 ```
 
-`host` is both the website and the address that the app uses. Only the people in `users` can sign in. The pictures of the map need no login, so keep the host at home or behind your [VPN](/configure/away-from-home/).
+`host` is both the website and the address that the app uses. Only the people in `users` can sign in, or everyone with a Kevin login when you set `maps.everyLogin: true`. The pictures of the map need no login, so keep the host at home or behind your [VPN](/configure/away-from-home/).
 
 The app is empty until the first map is built. Start it yourself, or wait for the 22nd of the month:
 
@@ -55,7 +55,7 @@ Then restart the `kevin-maps` deployment. Everything else works without the key.
 
 During a trip on Android, tap the button with the two people and pick who can see it. They see on their map where you are and when you arrive, on Android or in the browser. It stops by itself when the trip ends, and you can stop it earlier with the same button.
 
-- Only people in `users` can be picked, after they have opened Kevin Maps once. There are no links for others.
+- You can pick everyone who may sign in to Kevin Maps, once they have opened it. Someone who stays away for 30 days drops off the list until they open it again. There are no links for others.
 - It needs the key for [saved places](#saved-places), because the server keeps the names encrypted.
 - Without a connection, the others keep seeing your last position and how old it is, for up to 30 minutes.
 

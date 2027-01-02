@@ -30,7 +30,7 @@ Every setting, with a comment on what it does, is in [charts/kevin/values.yaml](
 | `errandRunner.quietFrom`, `errandRunner.quietTo` | The household's quiet hours |
 | `calendar.enabled`, `calendar.host`, `calendar.users`, `calendar.kevinCanAct` | Kevin Calendar |
 | `mail.enabled`, `mail.host`, `mail.users`, `mail.kevinCanAct` | Kevin Email |
-| `maps.enabled`, `maps.host`, `maps.users`, `maps.buildSchedule` | Kevin Maps |
+| `maps.enabled`, `maps.host`, `maps.users`, `maps.buildSchedule`, `maps.satelliteSchedule` | Kevin Maps |
 | `tasks.enabled`, `tasks.host`, `tasks.users`, `tasks.habiticaClient` | Kevin Tasks |
 | `texts.enabled`, `texts.relayHost`, `texts.linksHost` | Kevin Texts |
 | `librechat.loginDays` | How many days a login lasts |

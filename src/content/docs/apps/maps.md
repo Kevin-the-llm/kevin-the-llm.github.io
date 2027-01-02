@@ -44,12 +44,42 @@ docker run --rm ghcr.io/kevin-the-llm/kevin-maps:<version> python -m kevinmaps.s
 
 Then restart the `kevin-maps` deployment. Everything else works without the key.
 
+## Photos from above
+
+A button over the map shows photos of Iowa from above, with the names on top. They are from the U.S. Geological Survey, and the newest are from 2023. Your server downloads all of them before anybody looks, so nobody learns which places you look at.
+
+The button appears when the download is done. That takes more than a day and 14 GB of the maps volume. It starts on its own on Sunday at 3 AM, or when you start it yourself:
+
+```sh
+kubectl -n kevin create job first-photos --from=cronjob/kevin-maps-satellite
+```
+
+For no photos, set `maps.satelliteSchedule` to `""`.
+
+## Look around
+
+- **Tap a place** on the map to see what it is. Hold any other spot for its address and the way there.
+- **Search** shows all results on the map, not only in the list.
+
+## Plan a trip
+
+- **Stops.** Add up to eight stops, and drag them into another order.
+- **Tolls and highways.** Avoid either of them. The app remembers it.
+- **Time.** Say when you want to leave or arrive. The app tells you when to go, and can set an alarm for it. It counts no traffic for later.
+- **All turns.** The list shows every turn before you leave, and a tap on the next turn opens it during the trip.
+
 ## On the way
 
 - **Turn by turn.** The app shows and says each turn, also while the screen is off. When you leave the route, it asks your server for a new one.
+- **Speed limit.** The app shows the limit and your speed on a drive. The number turns red from more than 5 mph over. In Iowa it knows the limit on nearly every road, and in the other states mostly on highways.
+- **Lanes.** At most freeway exits it shows which lanes to take.
 - **Without a connection.** The route and the map along it are on your phone until the trip ends. You can follow it to the end, but the app can't find a new route until your phone reaches the server again.
 - **Stops.** Search for gas, food, a restroom or anything else along the route. Each result says how many minutes it adds, and a tap adds the stop.
 - **Closed roads and traffic jams.** In Iowa and Minnesota, routes go around closed roads, and show crashes and roadwork. Snow and ice also show in Nebraska, South Dakota, Wisconsin and Illinois. Slow traffic shows on Iowa's freeways, where the state has sensors. The server downloads all of this from the Iowa DOT every five minutes, for whole states. It never tells them about a trip.
+
+## Where you parked
+
+When a drive ends, the app remembers where the car is, and shows a P on the map. "I parked here" in the menu does the same. A tap on "Walk there" shows the way back. The place stays on your phone, and the app forgets it with the next drive or after two days.
 
 ## Share a trip
 

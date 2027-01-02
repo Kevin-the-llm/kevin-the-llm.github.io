@@ -23,7 +23,7 @@ Each app sends your data to the server address you type when you set it up. What
   - during a trip, the phone keeps the map along your route, and deletes it when the trip ends;
   - when you share a trip, the phone sends your server your position every 30 seconds, with where you are going and when you arrive. The people you pick see it until the trip ends or you stop. The server keeps only the newest position, in its memory and not on its disk. It forgets it when you stop, or after 30 minutes without a new one;
   - when you share where you are without a trip, the phone sends your server its position when you open the app and about every 15 minutes, also while the app is closed if you allowed that. The people you pick see it until you stop or the time you chose is over. The server keeps only the newest position, in its memory, and forgets it then, or after a day without a new one;
-  - your server keeps the name of each person who uses Kevin Maps, encrypted, so the others can pick them;
+  - your server keeps the name of each person who uses Kevin Maps, encrypted, with the last day they used it, so the others can pick them. A name goes after 30 days without use;
   - the microphone is used only while you talk to Kevin. The sound goes to your server, which turns it into words and doesn't keep it. Kevin reads the sentence and gets no location;
   - when you ask about something in your calendar, your server looks in your own Kevin Calendar;
   - when you tap to look up opening hours that the map lacks, the name and town of that business go to your server's web search, and from there to search engines.
